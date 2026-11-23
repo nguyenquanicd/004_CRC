@@ -65,9 +65,9 @@ Synthesis completed with no inferred latches or structural check failures.
 
 From the CRC directory: `make v2-verify`. Individual targets: `v2-sim`, `v2-synth`,
 `v2-mutation`, `v2-waveforms`, `v2-report`; `make v2-help` describes them.
-The single project Makefile owns all run commands. Test sources are in `tests/`;
-vectors, assertion-hit tables, tool commands and logs are retained in `sanity/`.
-Ten actual VCD/JSON/SVG windows are in `tests/waveforms_sim/`.
+The single project Makefile owns all run commands. Test sources are in `verification/tests/`;
+vectors, assertion-hit tables, tool commands and logs are retained in `verification/tests/sanity/`.
+Ten actual VCD/JSON/SVG windows are in `verification/tests/waveforms_sim/`.
 The comparison index labels literal differences from illustrative specification figures;
 functional and cycle-contract checks are reported separately by the assertions.
 
