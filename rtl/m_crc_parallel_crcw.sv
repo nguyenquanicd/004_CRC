@@ -55,7 +55,7 @@ module m_crc_parallel_crcw #(
       PARA_CRC_W : LPARA_CRC_W_DFLT,
   localparam logic [31:0] LPARA_DATA_W =
     ((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) &&
-     ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN,
+     ((PARA_DATA_W & (LPARA_BITS_PER_BYTE - 32'd1)) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN,
   localparam logic [31:0] LPARA_KEEP_W = LPARA_DATA_W / LPARA_BITS_PER_BYTE,
   localparam logic [31:0] LPARA_DATA_IDX_W = $clog2(LPARA_DATA_W),
   localparam logic [31:0] LPARA_COUNT_W = $clog2(LPARA_DATA_W + 32'd1),
@@ -95,6 +95,7 @@ module m_crc_parallel_crcw #(
   logic                   reg_busy;
   logic                   reg_augment;
   logic                   reg_crc_valid;
+  logic                   w_crc_done;
 
   function automatic logic [LPARA_CRC_W-1:0] f_crc_step(
     input logic [LPARA_CRC_W-1:0] i_crc,
@@ -158,7 +159,7 @@ module m_crc_parallel_crcw #(
             LPARA_KEEP_W - 32'd1 -
             ($bits(LPARA_DATA_W)'(w_bit_ord) / LPARA_BITS_PER_BYTE)
           );
-          w_bit_in_byte = $bits(w_bit_in_byte)'(w_bit_ord % LPARA_BITS_PER_BYTE);
+          w_bit_in_byte = $bits(w_bit_in_byte)'(w_bit_ord & (LPARA_BITS_PER_BYTE - 32'd1));
           if (PARA_CRC_REF_IN == 32'd1) begin
             w_data_idx = $bits(w_data_idx)'(
               (w_byte_idx * LPARA_BITS_PER_BYTE) + w_bit_in_byte
@@ -187,16 +188,11 @@ module m_crc_parallel_crcw #(
       reg_last <= 1'b0;
       reg_busy <= 1'b0;
       reg_augment <= 1'b0;
-      reg_crc_valid <= 1'b0;
     end else begin
-      if (reg_crc_valid && i_crc_ready) begin
-        reg_crc_valid <= 1'b0;
-      end
       if (reg_busy) begin
         reg_crc_state <= w_chunk_crc;
         if (reg_augment) begin
           reg_crc_output <= f_finalize(w_chunk_crc);
-          reg_crc_valid <= 1'b1;
           reg_crc_state <= PARA_CRC_INIT[LPARA_CRC_W-1:0];
           reg_busy <= 1'b0;
           reg_augment <= 1'b0;
@@ -219,6 +215,20 @@ module m_crc_parallel_crcw #(
         reg_chunk_idx <= '0;
         reg_busy <= 1'b1;
       end
+    end
+  end
+
+  // Flag the cycle that finalizes a message result.
+  assign w_crc_done = reg_busy & reg_augment;
+
+  // Hold the result valid flag; a new result has priority over the handshake.
+  always_ff @(posedge i_clk_crc) begin : p_ff_crc_valid
+    if (!i_rst_n_crc) begin
+      reg_crc_valid <= 1'b0;
+    end else if (w_crc_done) begin
+      reg_crc_valid <= 1'b1;
+    end else if (reg_crc_valid && i_crc_ready) begin
+      reg_crc_valid <= 1'b0;
     end
   end
 

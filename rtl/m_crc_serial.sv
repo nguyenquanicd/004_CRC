@@ -65,6 +65,7 @@ module m_crc_serial #(
   logic [LPARA_AUG_W-1:0] reg_aug_count;
   logic                   reg_busy;
   logic                   reg_crc_valid;
+  logic                   w_crc_done;
   logic [LPARA_CRC_W-1:0] w_crc_step;
 
   function automatic logic [LPARA_CRC_W-1:0] f_crc_step(
@@ -119,17 +120,11 @@ module m_crc_serial #(
       reg_aug_count <= '0;
       reg_busy <= 1'b0;
       reg_crc_output <= '0;
-      reg_crc_valid <= 1'b0;
     end else begin
-      if (reg_crc_valid && i_crc_ready) begin
-        reg_crc_valid <= 1'b0;
-      end
-
       if (reg_busy) begin
         reg_crc_state <= w_crc_step;
         if (reg_aug_count == $bits(reg_aug_count)'(32'd1)) begin
           reg_crc_output <= f_finalize(w_crc_step);
-          reg_crc_valid <= 1'b1;
           reg_crc_state <= PARA_CRC_INIT[LPARA_CRC_W-1:0];
           reg_aug_count <= '0;
           reg_busy <= 1'b0;
@@ -143,6 +138,20 @@ module m_crc_serial #(
           reg_aug_count <= $bits(reg_aug_count)'(PARA_CRC_W);
         end
       end
+    end
+  end
+
+  // Flag the cycle that finalizes a message result.
+  assign w_crc_done = reg_busy & (reg_aug_count == $bits(reg_aug_count)'(32'd1));
+
+  // Hold the result valid flag; a new result has priority over the handshake.
+  always_ff @(posedge i_clk_crc) begin : p_ff_crc_valid
+    if (!i_rst_n_crc) begin
+      reg_crc_valid <= 1'b0;
+    end else if (w_crc_done) begin
+      reg_crc_valid <= 1'b1;
+    end else if (reg_crc_valid && i_crc_ready) begin
+      reg_crc_valid <= 1'b0;
     end
   end
 
