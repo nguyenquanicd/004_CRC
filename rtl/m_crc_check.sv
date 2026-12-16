@@ -4,7 +4,7 @@
  * AI Flow      : VLSIT RTL Generator AI Automation Flow
  * AI Flow Page : https://github.com/nguyenquanicd/VLSIT_RTL_Generator_AI_Model
  * Date         : 2026-10-27
- * Description  : Selects one elaborated CRC method and compares its result with a frame reference.
+ * Description  : Connects one elaborated CRC method to the checker reference compare stage.
  */
 `timescale 1ns/1ps
 
@@ -83,24 +83,26 @@ module m_crc_check #(
   output logic                    o_check_crc_valid,
   input  wire                     i_check_crc_ready);
 
-  logic [LPARA_CRC_W-1:0] reg_check_crc_ref;
   logic [LPARA_CRC_W-1:0] w_method_crc;
   logic                   w_method_data_ready;
   logic                   w_method_crc_valid;
 
-  // Capture the reference only with an accepted final checker beat.
-  always_ff @(posedge i_clk_crc) begin : p_ff_check_reference
-    if (!i_rst_n_crc) begin
-      reg_check_crc_ref <= '0;
-    end else if (i_valid && w_method_data_ready && i_last) begin
-      reg_check_crc_ref <= i_check_crc;
-    end
-  end
-
-  // Compare the finalized method result with the reference sampled on the final beat.
-  assign o_data_ready = w_method_data_ready;
-  assign o_check_crc_valid = w_method_crc_valid;
-  assign o_check_pass = w_method_crc_valid & (w_method_crc == reg_check_crc_ref);
+  // Capture the final-beat reference and compare it with the selected method result.
+  m_crc_check_compare #(
+    .PARA_CRC_W (PARA_CRC_W)
+  ) u_crc_check_compare (
+    .i_clk_crc           (i_clk_crc),
+    .i_rst_n_crc         (i_rst_n_crc),
+    .i_valid             (i_valid),
+    .i_last              (i_last),
+    .i_check_crc         (i_check_crc),
+    .i_method_data_ready (w_method_data_ready),
+    .i_method_crc        (w_method_crc),
+    .i_method_crc_valid  (w_method_crc_valid),
+    .o_data_ready        (o_data_ready),
+    .o_check_pass        (o_check_pass),
+    .o_check_crc_valid   (o_check_crc_valid)
+  );
 
   // Elaboration selects exactly one method for this checker channel.
   generate

@@ -48,7 +48,7 @@ module m_crc_parallel #(
       PARA_CRC_W : LPARA_CRC_W_DFLT,
   localparam logic [31:0] LPARA_DATA_W =
     ((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) &&
-     ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN,
+     ((PARA_DATA_W & (LPARA_BITS_PER_BYTE - 32'd1)) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN,
   localparam logic [31:0] LPARA_KEEP_W = LPARA_DATA_W / LPARA_BITS_PER_BYTE
 ) (
   // Clock and reset
@@ -75,6 +75,7 @@ module m_crc_parallel #(
   logic                   reg_last;
   logic                   reg_busy;
   logic                   reg_crc_valid;
+  logic                   w_crc_done;
 
   function automatic logic [LPARA_CRC_W-1:0] f_crc_step(
     input logic [LPARA_CRC_W-1:0] i_crc,
@@ -160,15 +161,10 @@ module m_crc_parallel #(
       reg_keep <= '0;
       reg_last <= 1'b0;
       reg_busy <= 1'b0;
-      reg_crc_valid <= 1'b0;
     end else begin
-      if (reg_crc_valid && i_crc_ready) begin
-        reg_crc_valid <= 1'b0;
-      end
       if (reg_busy) begin
         if (reg_last) begin
           reg_crc_output <= f_finalize(w_crc_nxt);
-          reg_crc_valid <= 1'b1;
           reg_crc_state <= PARA_CRC_INIT[LPARA_CRC_W-1:0];
         end else begin
           reg_crc_state <= w_crc_nxt;
@@ -180,6 +176,20 @@ module m_crc_parallel #(
         reg_last <= i_last;
         reg_busy <= 1'b1;
       end
+    end
+  end
+
+  // Flag the cycle that finalizes a message result.
+  assign w_crc_done = reg_busy & reg_last;
+
+  // Hold the result valid flag; a new result has priority over the handshake.
+  always_ff @(posedge i_clk_crc) begin : p_ff_crc_valid
+    if (!i_rst_n_crc) begin
+      reg_crc_valid <= 1'b0;
+    end else if (w_crc_done) begin
+      reg_crc_valid <= 1'b1;
+    end else if (reg_crc_valid && i_crc_ready) begin
+      reg_crc_valid <= 1'b0;
     end
   end
 

@@ -49,7 +49,7 @@ module m_crc_initial_value #(
       PARA_CRC_W : LPARA_CRC_W_DFLT,
   localparam logic [31:0] LPARA_DATA_W =
     ((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) &&
-     ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN,
+     ((PARA_DATA_W & (LPARA_BITS_PER_BYTE - 32'd1)) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN,
   localparam logic [31:0] LPARA_KEEP_W = LPARA_DATA_W / LPARA_BITS_PER_BYTE,
   localparam logic [31:0] LPARA_BYTE_IDX_W =
     ($clog2(LPARA_KEEP_W) > 0) ? $clog2(LPARA_KEEP_W) : 32'd1,
@@ -83,6 +83,7 @@ module m_crc_initial_value #(
   logic                   reg_busy;
   logic                   reg_augment;
   logic                   reg_crc_valid;
+  logic                   w_crc_done;
   logic [LPARA_DATA_IDX_W-1:0] w_data_idx;
   logic [LPARA_CRC_W-1:0] w_crc_step;
   logic                   w_payload_done;
@@ -165,17 +166,12 @@ module m_crc_initial_value #(
       reg_last <= 1'b0;
       reg_busy <= 1'b0;
       reg_augment <= 1'b0;
-      reg_crc_valid <= 1'b0;
     end else begin
-      if (reg_crc_valid && i_crc_ready) begin
-        reg_crc_valid <= 1'b0;
-      end
       if (reg_busy) begin
         reg_crc_state <= w_crc_step;
         if (reg_augment) begin
           if (reg_aug_count == $bits(reg_aug_count)'(32'd1)) begin
             reg_crc_output <= f_finalize(w_crc_step);
-            reg_crc_valid <= 1'b1;
             reg_crc_state <= PARA_CRC_INIT[LPARA_CRC_W-1:0];
             reg_aug_count <= '0;
             reg_augment <= 1'b0;
@@ -211,6 +207,21 @@ module m_crc_initial_value #(
         reg_bit_idx <= '0;
         reg_busy <= 1'b1;
       end
+    end
+  end
+
+  // Flag the cycle that finalizes a message result.
+  assign w_crc_done = reg_busy & reg_augment &
+                      (reg_aug_count == $bits(reg_aug_count)'(32'd1));
+
+  // Hold the result valid flag; a new result has priority over the handshake.
+  always_ff @(posedge i_clk_crc) begin : p_ff_crc_valid
+    if (!i_rst_n_crc) begin
+      reg_crc_valid <= 1'b0;
+    end else if (w_crc_done) begin
+      reg_crc_valid <= 1'b1;
+    end else if (reg_crc_valid && i_crc_ready) begin
+      reg_crc_valid <= 1'b0;
     end
   end
 

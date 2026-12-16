@@ -78,7 +78,7 @@ module m_crc_engine #(
      ((PARA_DATA_W == 32'd1) ||
       ((PARA_DATA_W >= LPARA_DATA_W_MIN) &&
        (PARA_DATA_W <= LPARA_DATA_W_MAX) &&
-       ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0))) &&
+       ((PARA_DATA_W & (LPARA_BITS_PER_BYTE - 32'd1)) == 32'd0))) &&
      (PARA_CRC_POLY != 32'd0) && (PARA_CRC_POLY[0] == 1'b1) &&
      ((PARA_CRC_POLY >> LPARA_CRC_W) == 32'd0) &&
      ((PARA_CRC_INIT >> LPARA_CRC_W) == 32'd0) &&
@@ -90,10 +90,10 @@ module m_crc_engine #(
       ((PARA_CRC_METHOD != LPARA_METHOD_SERIAL_BIT) &&
        (PARA_DATA_W >= LPARA_DATA_W_MIN) &&
        (PARA_DATA_W <= LPARA_DATA_W_MAX) &&
-       ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0))) &&
+       ((PARA_DATA_W & (LPARA_BITS_PER_BYTE - 32'd1)) == 32'd0))) &&
      ((PARA_CRC_METHOD != LPARA_METHOD_CHUNKED) ||
       ((PARA_CAL_W == PARA_CRC_W) && (PARA_DATA_W >= LPARA_CAL_W) &&
-       ((PARA_DATA_W % LPARA_CAL_W) == 32'd0))) &&
+       (((PARA_DATA_W / LPARA_CAL_W) * LPARA_CAL_W) == PARA_DATA_W))) &&
      ((PARA_CRC_METHOD != LPARA_METHOD_REFLECTED) ||
       (PARA_DATA_W >= PARA_CRC_W))) ? 32'd1 : 32'd0
 ) (

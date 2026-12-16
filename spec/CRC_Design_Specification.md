@@ -399,14 +399,15 @@ Use statically bounded, zero-based generate loops and declare genvar in the gene
 |---|---|---|---|---|
 | `m_crc_engine` | Structural top; connects two independent channels and passes the common parameters | Top-level | CLK-CRC / RST-CRC | Generator and checker streams/results |
 | `m_crc_gen` | Generator frame state, CRC result handshake, and selected method instance | `m_crc_engine` / `u_crc_gen` | CLK-CRC / RST-CRC | Generator stream and CRC result |
-| `m_crc_check` | Checker frame state, final-beat reference capture, comparison, and selected method instance | `m_crc_engine` / `u_crc_check` | CLK-CRC / RST-CRC | Independent checker stream and pass/fail result |
+| `m_crc_check` | Structural checker channel wrapper; instantiates the selected method and the reference compare stage | `m_crc_engine` / `u_crc_check` | CLK-CRC / RST-CRC | Independent checker stream and pass/fail result |
+| `m_crc_check_compare` | Final-beat reference CRC capture and comparison with the selected method result | `m_crc_check` / `u_crc_check_compare` | CLK-CRC / RST-CRC | Internal method result and checker pass/fail result |
 | `m_crc_serial` | One-bit-per-cycle recurrence for frame payload | One instance under each channel wrapper when method 0 | CLK-CRC / RST-CRC | Internal method interface; `PARA_DATA_W=1` |
 | `m_crc_initial_value` | Serial processing architecture adapted to use common `PARA_CRC_INIT` and payload semantics | One instance under each channel wrapper when method 1 | CLK-CRC / RST-CRC | Internal method interface |
 | `m_crc_parallel` | Full-word parallel recurrence | One instance under each channel wrapper when method 2 | CLK-CRC / RST-CRC | Internal method interface |
 | `m_crc_parallel_crcw` | Chunked recurrence | One instance under each channel wrapper when method 3 | CLK-CRC / RST-CRC | Internal method interface |
 | `m_crc_parallel_full` | Full-word parallel recurrence with reflection/finalization options | One instance under each channel wrapper when method 4 | CLK-CRC / RST-CRC | Internal method interface |
 
-Each channel wrapper elaborates exactly one selected method module. The selected method therefore appears twice in the complete hierarchy, once beneath `m_crc_gen` and once beneath `m_crc_check`; the other four method modules are absent from the synthesized hierarchy. The wrappers shall not share CRC state or impose arbitration between streams.
+Each channel wrapper elaborates exactly one selected method module. The selected method therefore appears twice in the complete hierarchy, once beneath `m_crc_gen` and once beneath `m_crc_check`; the other four method modules are absent from the synthesized hierarchy. The wrappers shall not share CRC state or impose arbitration between streams. Both channel wrappers are structural: `m_crc_gen` contains only the method instance, and `m_crc_check` contains only the method instance and `m_crc_check_compare`.
 
 Identify structural top, state owners, and placement of protocol adapters, decode, arithmetic, and register logic. Keep functional logic in child modules.
 

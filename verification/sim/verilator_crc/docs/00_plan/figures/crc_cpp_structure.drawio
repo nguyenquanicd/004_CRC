@@ -1,0 +1,27 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="crc-dv" name="CRC testbench structure">
+    <mxGraphModel page="1" pageWidth="1220" pageHeight="770"><root>
+      <mxCell id="0"/><mxCell id="1" parent="0"/>
+      <mxCell id="run" value="run_crc.py / base test and scenario" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="36" y="55" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="model" value="crc_model.py / vector generation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="36" y="171" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="main" value="crc_main.cpp / Verilator context and clock/reset" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="302" y="55" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="driver" value="CrcDriver / input and result-ready APIs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="302" y="171" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="top" value="crc_sim_top / parameterized port wrapper" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="569" y="55" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="dut" value="m_crc_engine / M0–M4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="854" y="55" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="hdl" value="crc_port_assert / wrapper instance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="855" y="171" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="mon" value="CrcMonitor / CrcChecks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="569" y="302" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="cov" value="crc_coverage.py / run results" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="855" y="302" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="legend" value="Legend · Blue active · Purple passive · Green DUT boundary · Gray offline/control · Arrows show data or control direction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="42" y="650" width="890" height="42" as="geometry"/></mxCell>
+      <mxCell id="e0" value="config, scenario and seed" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="run" target="main"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e1" value="generate vectors" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="run" target="model"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e2" value="vector file" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="model" target="main"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e3" value="clock and reset steps" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="main" target="driver"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e4" value="top port members" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="driver" target="top"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e5" value="clock/reset, generator/checker ports" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="top" target="dut"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e6" value="parameterized boundary ports" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="top" target="hdl"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e7" value="pre-/post-edge samples" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="top" target="mon"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e8" value="assertion log" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="hdl" target="cov"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e9" value="results and functional IDs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="mon" target="cov"><mxGeometry relative="1" as="geometry"/></mxCell>
+    </root></mxGraphModel>
+  </diagram>
+</mxfile>

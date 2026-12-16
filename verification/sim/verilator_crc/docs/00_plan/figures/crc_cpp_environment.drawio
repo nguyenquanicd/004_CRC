@@ -1,0 +1,27 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="crc-dv" name="CRC C++ environment">
+    <mxGraphModel page="1" pageWidth="1220" pageHeight="770"><root>
+      <mxCell id="0"/><mxCell id="1" parent="0"/>
+      <mxCell id="run" value="run_crc.py / testcase selection" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="36" y="51" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="model" value="crc_model.py / independent vector oracle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="305" y="51" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="dut" value="m_crc_engine / M0–M4, one configuration per build" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="305" y="296" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="driver" value="CrcDriver / crc_main.cpp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="36" y="296" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="monitor" value="CrcMonitor / crc_monitor.cpp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="577" y="296" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="check" value="CrcChecks / crc_checks.cpp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="577" y="465" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="cov" value="crc_coverage.py / metrics and report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="845" y="465" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="hdl" value="crc_port_assert / crc_port_assert.sv" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="845" y="296" width="190" height="64" as="geometry"/></mxCell>
+      <mxCell id="legend" value="Legend · Blue active · Purple passive · Green DUT boundary · Gray offline/control · Arrows show data or control direction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="42" y="650" width="890" height="42" as="geometry"/></mxCell>
+      <mxCell id="e0" value="case, seed, parameters" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="run" target="model"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e1" value="payload / reference vectors" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="model" target="driver"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e2" value="expected CRC and vector IDs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="model" target="check"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e3" value="clock, reset, two input streams, two output-ready" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="driver" target="dut"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e4" value="input data-ready" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="dut" target="driver"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e5" value="port snapshot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="dut" target="monitor"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e6" value="driven port snapshot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="driver" target="monitor"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e7" value="accepted beats, timestamps, results" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="monitor" target="check"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e8" value="observed DUT boundary ports only" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="dut" target="hdl"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e9" value="assertion counters and code database" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="hdl" target="cov"><mxGeometry relative="1" as="geometry"/></mxCell>
+      <mxCell id="e10" value="verdict and functional bins" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" edge="1" parent="1" source="check" target="cov"><mxGeometry relative="1" as="geometry"/></mxCell>
+    </root></mxGraphModel>
+  </diagram>
+</mxfile>

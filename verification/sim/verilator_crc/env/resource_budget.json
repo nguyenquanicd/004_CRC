@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "max_parallel_jobs": 1,
+  "disk_free_floor_bytes": 3221225472,
+  "pilot_output_budget_bytes": 268435456,
+  "build_timeout_seconds": 600,
+  "simulation_timeout_seconds": 60,
+  "waveform": {"depth": 1, "case_scope": "top-level ports", "windows": "First seed of selected scenarios"},
+  "host_memory": {"status": "not_measured", "reason": "Win32_OperatingSystem CIM access denied. Keep simulator and compiler serial."}
+}
