@@ -1,0 +1,66 @@
+{
+  "title": "Children of m_crc_check (m_crc_check.sv)",
+  "out_name": "l1_m_crc_check.drawio",
+  "layout": {
+    "allow_crossings": true
+  },
+  "nodes": [
+    {
+      "id": "PIN",
+      "kind": "start",
+      "text": "inputs of m_crc_check"
+    },
+    {
+      "id": "I_u_crc_serial",
+      "kind": "block",
+      "text": "u_crc_serial\nm_crc_serial"
+    },
+    {
+      "id": "I_u_crc_initial_value",
+      "kind": "block",
+      "text": "u_crc_initial_value\nm_crc_initial_value"
+    },
+    {
+      "id": "I_u_crc_parallel",
+      "kind": "block",
+      "text": "u_crc_parallel\nm_crc_parallel"
+    },
+    {
+      "id": "I_u_crc_parallel_crcw",
+      "kind": "block",
+      "text": "u_crc_parallel_crcw\nm_crc_parallel_crcw"
+    },
+    {
+      "id": "I_u_crc_parallel_full",
+      "kind": "block",
+      "text": "u_crc_parallel_full\nm_crc_parallel_full"
+    }
+  ],
+  "edges": [
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_initial_value",
+      "label": "i_check_crc_ready, i_clk_crc +5"
+    },
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_parallel",
+      "label": "i_check_crc_ready, i_clk_crc +5"
+    },
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_parallel_crcw",
+      "label": "i_check_crc_ready, i_clk_crc +5"
+    },
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_parallel_full",
+      "label": "i_check_crc_ready, i_clk_crc +5"
+    },
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_serial",
+      "label": "i_check_crc_ready, i_clk_crc +5"
+    }
+  ]
+}

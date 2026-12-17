@@ -1,0 +1,9 @@
+{
+  "gate": "G5",
+  "approver": "Nguyễn Quân",
+  "date": "2026-12-17",
+  "rtl_manifest_sha256": "310a5a71c5ae6ddb9ca013394befd7ca7df8f404fd093c7d81b22199e5e3a4ab",
+  "audit_sha256": "ec36ad9fd8e925a68469f1feced6ce690f76423f643dd3c825f1645965d5d3a8",
+  "functional_bins_sha256": "e741fdc4652b327ba6aea5a7db9c7fbfaafba3c53395eadb1dbcaeeff2c3d396",
+  "excluded_points": 1666
+}

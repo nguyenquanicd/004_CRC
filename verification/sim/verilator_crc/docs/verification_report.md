@@ -1,5 +1,7 @@
 # Báo cáo xác minh 004_CRC bằng Verilator
 
+Nguyễn Quân đã duyệt G5 cho RTL hiện tại. Sau 1.666 exclusion, mỗi metric Verilator có điểm đo đạt 100% ở cả 5 method legacy. Functional coverage đạt 739/739. Các bảng bên dưới lưu kết quả của baseline gốc. [Coverage report thống nhất: cách tính, raw, sau G5 và các file bằng chứng](../../../../review/crc_coverage_closure_20261217/coverage_report.md)
+
 | Hạng mục | Kết quả |
 |---|---|
 | Phạm vi | Block `m_crc_engine`, đặc tả 0.1, methods 0–4, 33 cấu hình |

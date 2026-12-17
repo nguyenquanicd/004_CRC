@@ -1,0 +1,3245 @@
+{
+  "root": [
+    "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\004_CRC\\rtl"
+  ],
+  "top": "m_crc_engine",
+  "top_candidates": [
+    "m_crc_engine"
+  ],
+  "files": [
+    "m_crc_check.sv",
+    "m_crc_engine.sv",
+    "m_crc_gen.sv",
+    "m_crc_initial_value.sv",
+    "m_crc_parallel.sv",
+    "m_crc_parallel_crcw.sv",
+    "m_crc_parallel_full.sv",
+    "m_crc_serial.sv"
+  ],
+  "unresolved_instances": [],
+  "hierarchy": {
+    "module": "m_crc_engine",
+    "children": [
+      {
+        "inst": "u_crc_gen",
+        "module": "m_crc_gen",
+        "file": "m_crc_engine.sv",
+        "line": 132,
+        "count": 1,
+        "count_expr": "if(LPARA_PARAM_VALID == 32'd1)",
+        "conditional": true,
+        "param_overrides": [
+          {
+            "name": "PARA_CRC_METHOD",
+            "value": "PARA_CRC_METHOD"
+          },
+          {
+            "name": "PARA_CRC_W",
+            "value": "PARA_CRC_W"
+          },
+          {
+            "name": "PARA_DATA_W",
+            "value": "PARA_DATA_W"
+          },
+          {
+            "name": "PARA_CRC_POLY",
+            "value": "PARA_CRC_POLY"
+          },
+          {
+            "name": "PARA_CRC_INIT",
+            "value": "PARA_CRC_INIT"
+          },
+          {
+            "name": "PARA_CRC_XOR_OUT",
+            "value": "PARA_CRC_XOR_OUT"
+          },
+          {
+            "name": "PARA_CRC_REF_IN",
+            "value": "PARA_CRC_REF_IN"
+          },
+          {
+            "name": "PARA_CRC_REF_OUT",
+            "value": "PARA_CRC_REF_OUT"
+          },
+          {
+            "name": "PARA_CAL_W",
+            "value": "PARA_CAL_W"
+          }
+        ],
+        "children": [
+          {
+            "inst": "u_crc_serial",
+            "module": "m_crc_serial",
+            "file": "m_crc_gen.sv",
+            "line": 88,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_SERIAL_BIT)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_initial_value",
+            "module": "m_crc_initial_value",
+            "file": "m_crc_gen.sv",
+            "line": 108,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_SERIAL_WORD)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_parallel",
+            "module": "m_crc_parallel",
+            "file": "m_crc_gen.sv",
+            "line": 129,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_PARALLEL)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_parallel_crcw",
+            "module": "m_crc_parallel_crcw",
+            "file": "m_crc_gen.sv",
+            "line": 150,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_CHUNKED)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              },
+              {
+                "name": "PARA_CAL_W",
+                "value": "PARA_CAL_W"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_parallel_full",
+            "module": "m_crc_parallel_full",
+            "file": "m_crc_gen.sv",
+            "line": 172,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_REFLECTED)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "inst": "u_crc_check",
+        "module": "m_crc_check",
+        "file": "m_crc_engine.sv",
+        "line": 156,
+        "count": 1,
+        "count_expr": "if(LPARA_PARAM_VALID == 32'd1)",
+        "conditional": true,
+        "param_overrides": [
+          {
+            "name": "PARA_CRC_METHOD",
+            "value": "PARA_CRC_METHOD"
+          },
+          {
+            "name": "PARA_CRC_W",
+            "value": "PARA_CRC_W"
+          },
+          {
+            "name": "PARA_DATA_W",
+            "value": "PARA_DATA_W"
+          },
+          {
+            "name": "PARA_CRC_POLY",
+            "value": "PARA_CRC_POLY"
+          },
+          {
+            "name": "PARA_CRC_INIT",
+            "value": "PARA_CRC_INIT"
+          },
+          {
+            "name": "PARA_CRC_XOR_OUT",
+            "value": "PARA_CRC_XOR_OUT"
+          },
+          {
+            "name": "PARA_CRC_REF_IN",
+            "value": "PARA_CRC_REF_IN"
+          },
+          {
+            "name": "PARA_CRC_REF_OUT",
+            "value": "PARA_CRC_REF_OUT"
+          },
+          {
+            "name": "PARA_CAL_W",
+            "value": "PARA_CAL_W"
+          }
+        ],
+        "children": [
+          {
+            "inst": "u_crc_serial",
+            "module": "m_crc_serial",
+            "file": "m_crc_check.sv",
+            "line": 108,
+            "count": 1,
+            "count_expr": "if(id = w_method_crc_valid; assign o_check_pass = w_method_crc_valid & (w_method_crc == reg_check_crc_ref); generate if (PARA_CRC_METHOD == LPARA_METHOD_SERIAL_BIT)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_initial_value",
+            "module": "m_crc_initial_value",
+            "file": "m_crc_check.sv",
+            "line": 128,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_SERIAL_WORD)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_parallel",
+            "module": "m_crc_parallel",
+            "file": "m_crc_check.sv",
+            "line": 149,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_PARALLEL)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_parallel_crcw",
+            "module": "m_crc_parallel_crcw",
+            "file": "m_crc_check.sv",
+            "line": 170,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_CHUNKED)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              },
+              {
+                "name": "PARA_CAL_W",
+                "value": "PARA_CAL_W"
+              }
+            ],
+            "children": []
+          },
+          {
+            "inst": "u_crc_parallel_full",
+            "module": "m_crc_parallel_full",
+            "file": "m_crc_check.sv",
+            "line": 192,
+            "count": 1,
+            "count_expr": "if(PARA_CRC_METHOD == LPARA_METHOD_REFLECTED)",
+            "conditional": true,
+            "param_overrides": [
+              {
+                "name": "PARA_CRC_W",
+                "value": "PARA_CRC_W"
+              },
+              {
+                "name": "PARA_DATA_W",
+                "value": "PARA_DATA_W"
+              },
+              {
+                "name": "PARA_CRC_POLY",
+                "value": "PARA_CRC_POLY"
+              },
+              {
+                "name": "PARA_CRC_INIT",
+                "value": "PARA_CRC_INIT"
+              },
+              {
+                "name": "PARA_CRC_XOR_OUT",
+                "value": "PARA_CRC_XOR_OUT"
+              },
+              {
+                "name": "PARA_CRC_REF_IN",
+                "value": "PARA_CRC_REF_IN"
+              },
+              {
+                "name": "PARA_CRC_REF_OUT",
+                "value": "PARA_CRC_REF_OUT"
+              }
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "totals": {
+    "m_crc_gen": {
+      "total": 1,
+      "unknown": false
+    },
+    "m_crc_serial": {
+      "total": 2,
+      "unknown": false
+    },
+    "m_crc_initial_value": {
+      "total": 2,
+      "unknown": false
+    },
+    "m_crc_parallel": {
+      "total": 2,
+      "unknown": false
+    },
+    "m_crc_parallel_crcw": {
+      "total": 2,
+      "unknown": false
+    },
+    "m_crc_parallel_full": {
+      "total": 2,
+      "unknown": false
+    },
+    "m_crc_check": {
+      "total": 1,
+      "unknown": false
+    }
+  },
+  "modules": {
+    "m_crc_check": {
+      "name": "m_crc_check",
+      "file": "m_crc_check.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_METHOD",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CAL_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_SERIAL_BIT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_SERIAL_WORD",
+          "default": "32'd1",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_PARALLEL",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_CHUNKED",
+          "default": "32'd3",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_REFLECTED",
+          "default": "32'd4",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W == 32'd1) || ((PARA_DATA_W >= LPARA_DATA_W_MIN) && (PARA_DATA_W <= LPARA_DATA_W_MAX))) ? PARA_DATA_W : LPARA_DATA_W_MIN",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "(LPARA_DATA_W + LPARA_BITS_PER_BYTE - 32'd1) / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_check_crc",
+          "dir": "input",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "o_check_pass",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "o_check_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_check_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        }
+      ],
+      "instances": [
+        {
+          "inst": "u_crc_serial",
+          "module": "m_crc_serial",
+          "file": "m_crc_check.sv",
+          "line": 108,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "id = w_method_crc_valid; assign o_check_pass = w_method_crc_valid & (w_method_crc == reg_check_crc_ref); generate if (PARA_CRC_METHOD == LPARA_METHOD_SERIAL_BIT"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "w_method_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "w_method_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "w_method_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_check_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_initial_value",
+          "module": "m_crc_initial_value",
+          "file": "m_crc_check.sv",
+          "line": 128,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_SERIAL_WORD"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "w_method_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "w_method_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "w_method_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_check_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_parallel",
+          "module": "m_crc_parallel",
+          "file": "m_crc_check.sv",
+          "line": 149,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_PARALLEL"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "w_method_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "w_method_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "w_method_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_check_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_parallel_crcw",
+          "module": "m_crc_parallel_crcw",
+          "file": "m_crc_check.sv",
+          "line": 170,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            },
+            {
+              "name": "PARA_CAL_W",
+              "value": "PARA_CAL_W"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_CHUNKED"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "w_method_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "w_method_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "w_method_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_check_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_parallel_full",
+          "module": "m_crc_parallel_full",
+          "file": "m_crc_check.sv",
+          "line": 192,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_REFLECTED"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "w_method_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "w_method_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "w_method_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_check_crc_ready"
+            }
+          ]
+        }
+      ],
+      "lines": 209,
+      "child_modules": [
+        "m_crc_initial_value",
+        "m_crc_parallel",
+        "m_crc_parallel_crcw",
+        "m_crc_parallel_full",
+        "m_crc_serial"
+      ]
+    },
+    "m_crc_engine": {
+      "name": "m_crc_engine",
+      "file": "m_crc_engine.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_METHOD",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CAL_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_MIN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_MAX",
+          "default": "32'd4",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_SERIAL_BIT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_CHUNKED",
+          "default": "32'd3",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_REFLECTED",
+          "default": "32'd4",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CAL_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CAL_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CAL_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W >= 32'd1) && (PARA_DATA_W <= LPARA_DATA_W_MAX)) ? PARA_DATA_W : LPARA_DATA_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "(LPARA_DATA_W + LPARA_BITS_PER_BYTE - 32'd1) / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CAL_W",
+          "default": "((PARA_CAL_W >= LPARA_CAL_W_MIN) && (PARA_CAL_W <= LPARA_CAL_W_MAX)) ? PARA_CAL_W : LPARA_CAL_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_PARAM_VALID",
+          "default": "((PARA_CRC_METHOD >= LPARA_METHOD_MIN) && (PARA_CRC_METHOD <= LPARA_METHOD_MAX) && (PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX) && ((PARA_DATA_W == 32'd1) || ((PARA_DATA_W >= LPARA_DATA_W_MIN) && (PARA_DATA_W <= LPARA_DATA_W_MAX) && ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0))) && (PARA_CRC_POLY != 32'd0) && (PARA_CRC_POLY[0] == 1'b1) && ((PARA_CRC_POLY >> LPARA_CRC_W) == 32'd0) && ((PARA_CRC_INIT >> LPARA_CRC_W) == 32'd0) && ((PARA_CRC_XOR_OUT >> LPARA_CRC_W) == 32'd0) && (PARA_CRC_REF_IN <= 32'd1) && (PARA_CRC_REF_OUT <= 32'd1) && (PARA_CAL_W >= LPARA_CAL_W_MIN) && (PARA_CAL_W <= LPARA_CAL_W_MAX) && (((PARA_CRC_METHOD == LPARA_METHOD_SERIAL_BIT) && (PARA_DATA_W == 32'd1)) || ((PARA_CRC_METHOD != LPARA_METHOD_SERIAL_BIT) && (PARA_DATA_W >= LPARA_DATA_W_MIN) && (PARA_DATA_W <= LPARA_DATA_W_MAX) && ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0))) && ((PARA_CRC_METHOD != LPARA_METHOD_CHUNKED) || ((PARA_CAL_W == PARA_CRC_W) && (PARA_DATA_W >= LPARA_CAL_W) && ((PARA_DATA_W % LPARA_CAL_W) == 32'd0))) && ((PARA_CRC_METHOD != LPARA_METHOD_REFLECTED) || (PARA_DATA_W >= PARA_CRC_W))) ? 32'd1 : 32'd0",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_gen_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_gen_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_gen_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_gen_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "o_gen_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "o_gen_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "o_gen_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_gen_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_check_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_check_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_check_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_check_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_check_crc",
+          "dir": "input",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "o_check_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "o_check_pass",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "o_check_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 99
+        },
+        {
+          "name": "i_check_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 99
+        }
+      ],
+      "instances": [
+        {
+          "inst": "u_crc_gen",
+          "module": "m_crc_gen",
+          "file": "m_crc_engine.sv",
+          "line": 132,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_METHOD",
+              "value": "PARA_CRC_METHOD"
+            },
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            },
+            {
+              "name": "PARA_CAL_W",
+              "value": "PARA_CAL_W"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "LPARA_PARAM_VALID == 32'd1"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_gen_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_gen_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_gen_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_gen_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_gen_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "o_gen_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "o_gen_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_gen_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_check",
+          "module": "m_crc_check",
+          "file": "m_crc_engine.sv",
+          "line": 156,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_METHOD",
+              "value": "PARA_CRC_METHOD"
+            },
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            },
+            {
+              "name": "PARA_CAL_W",
+              "value": "PARA_CAL_W"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "LPARA_PARAM_VALID == 32'd1"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_check_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_check_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_check_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_check_last"
+            },
+            {
+              "port": "i_check_crc",
+              "expr": "i_check_crc"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_check_data_ready"
+            },
+            {
+              "port": "o_check_pass",
+              "expr": "o_check_pass"
+            },
+            {
+              "port": "o_check_crc_valid",
+              "expr": "o_check_crc_valid"
+            },
+            {
+              "port": "i_check_crc_ready",
+              "expr": "i_check_crc_ready"
+            }
+          ]
+        }
+      ],
+      "lines": 174,
+      "child_modules": [
+        "m_crc_check",
+        "m_crc_gen"
+      ]
+    },
+    "m_crc_gen": {
+      "name": "m_crc_gen",
+      "file": "m_crc_gen.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_METHOD",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CAL_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_SERIAL_BIT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_SERIAL_WORD",
+          "default": "32'd1",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_PARALLEL",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_CHUNKED",
+          "default": "32'd3",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_METHOD_REFLECTED",
+          "default": "32'd4",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W == 32'd1) || ((PARA_DATA_W >= LPARA_DATA_W_MIN) && (PARA_DATA_W <= LPARA_DATA_W_MAX))) ? PARA_DATA_W : LPARA_DATA_W_MIN",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "(LPARA_DATA_W + LPARA_BITS_PER_BYTE - 32'd1) / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "o_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "o_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 68
+        },
+        {
+          "name": "i_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 68
+        }
+      ],
+      "instances": [
+        {
+          "inst": "u_crc_serial",
+          "module": "m_crc_serial",
+          "file": "m_crc_gen.sv",
+          "line": 88,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_SERIAL_BIT"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "o_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "o_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_initial_value",
+          "module": "m_crc_initial_value",
+          "file": "m_crc_gen.sv",
+          "line": 108,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_SERIAL_WORD"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "o_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "o_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_parallel",
+          "module": "m_crc_parallel",
+          "file": "m_crc_gen.sv",
+          "line": 129,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_PARALLEL"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "o_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "o_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_parallel_crcw",
+          "module": "m_crc_parallel_crcw",
+          "file": "m_crc_gen.sv",
+          "line": 150,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            },
+            {
+              "name": "PARA_CAL_W",
+              "value": "PARA_CAL_W"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_CHUNKED"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "o_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "o_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_crc_ready"
+            }
+          ]
+        },
+        {
+          "inst": "u_crc_parallel_full",
+          "module": "m_crc_parallel_full",
+          "file": "m_crc_gen.sv",
+          "line": 172,
+          "param_overrides": [
+            {
+              "name": "PARA_CRC_W",
+              "value": "PARA_CRC_W"
+            },
+            {
+              "name": "PARA_DATA_W",
+              "value": "PARA_DATA_W"
+            },
+            {
+              "name": "PARA_CRC_POLY",
+              "value": "PARA_CRC_POLY"
+            },
+            {
+              "name": "PARA_CRC_INIT",
+              "value": "PARA_CRC_INIT"
+            },
+            {
+              "name": "PARA_CRC_XOR_OUT",
+              "value": "PARA_CRC_XOR_OUT"
+            },
+            {
+              "name": "PARA_CRC_REF_IN",
+              "value": "PARA_CRC_REF_IN"
+            },
+            {
+              "name": "PARA_CRC_REF_OUT",
+              "value": "PARA_CRC_REF_OUT"
+            }
+          ],
+          "array": "",
+          "generate": [
+            {
+              "kind": "if",
+              "cond": "PARA_CRC_METHOD == LPARA_METHOD_REFLECTED"
+            }
+          ],
+          "connections": [
+            {
+              "port": "i_clk_crc",
+              "expr": "i_clk_crc"
+            },
+            {
+              "port": "i_rst_n_crc",
+              "expr": "i_rst_n_crc"
+            },
+            {
+              "port": "i_data",
+              "expr": "i_data"
+            },
+            {
+              "port": "i_keep",
+              "expr": "i_keep"
+            },
+            {
+              "port": "i_valid",
+              "expr": "i_valid"
+            },
+            {
+              "port": "i_last",
+              "expr": "i_last"
+            },
+            {
+              "port": "o_data_ready",
+              "expr": "o_data_ready"
+            },
+            {
+              "port": "o_crc",
+              "expr": "o_crc"
+            },
+            {
+              "port": "o_crc_valid",
+              "expr": "o_crc_valid"
+            },
+            {
+              "port": "i_crc_ready",
+              "expr": "i_crc_ready"
+            }
+          ]
+        }
+      ],
+      "lines": 189,
+      "child_modules": [
+        "m_crc_initial_value",
+        "m_crc_parallel",
+        "m_crc_parallel_crcw",
+        "m_crc_parallel_full",
+        "m_crc_serial"
+      ]
+    },
+    "m_crc_initial_value": {
+      "name": "m_crc_initial_value",
+      "file": "m_crc_initial_value.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BIT_IDX_W",
+          "default": "32'd3",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) && ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "LPARA_DATA_W / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BYTE_IDX_W",
+          "default": "($clog2(LPARA_KEEP_W) > 0) ? $clog2(LPARA_KEEP_W) : 32'd1",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_AUG_W",
+          "default": "$clog2(LPARA_CRC_W + 32'd1)",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_IDX_W",
+          "default": "$clog2(LPARA_DATA_W)",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "o_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "o_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 58
+        },
+        {
+          "name": "i_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 58
+        }
+      ],
+      "instances": [],
+      "lines": 219,
+      "child_modules": []
+    },
+    "m_crc_parallel": {
+      "name": "m_crc_parallel",
+      "file": "m_crc_parallel.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) && ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "LPARA_DATA_W / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "o_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "o_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        }
+      ],
+      "instances": [],
+      "lines": 188,
+      "child_modules": []
+    },
+    "m_crc_parallel_crcw": {
+      "name": "m_crc_parallel_crcw",
+      "file": "m_crc_parallel_crcw.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CAL_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CHUNK_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CHUNK_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CHUNK_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) && ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "LPARA_DATA_W / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_IDX_W",
+          "default": "$clog2(LPARA_DATA_W)",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_COUNT_W",
+          "default": "$clog2(LPARA_DATA_W + 32'd1)",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CHUNK_W",
+          "default": "((PARA_CAL_W >= LPARA_CHUNK_W_MIN) && (PARA_CAL_W <= LPARA_CHUNK_W_MAX)) ? PARA_CAL_W : LPARA_CHUNK_W_DFLT",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "o_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "o_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 65
+        },
+        {
+          "name": "i_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 65
+        }
+      ],
+      "instances": [],
+      "lines": 227,
+      "child_modules": []
+    },
+    "m_crc_parallel_full": {
+      "name": "m_crc_parallel_full",
+      "file": "m_crc_parallel_full.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_IN",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MIN",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_WORD_MAX",
+          "default": "32'd256",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_BITS_PER_BYTE",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "((PARA_DATA_W >= LPARA_WORD_MIN) && (PARA_DATA_W <= LPARA_WORD_MAX) && ((PARA_DATA_W % LPARA_BITS_PER_BYTE) == 32'd0)) ? PARA_DATA_W : LPARA_WORD_MIN",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "LPARA_DATA_W / LPARA_BITS_PER_BYTE",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "o_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "o_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 53
+        },
+        {
+          "name": "i_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 53
+        }
+      ],
+      "instances": [],
+      "lines": 204,
+      "child_modules": []
+    },
+    "m_crc_serial": {
+      "name": "m_crc_serial",
+      "file": "m_crc_serial.sv",
+      "line": 11,
+      "params": [
+        {
+          "name": "PARA_CRC_W",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_DATA_W",
+          "default": "32'd1",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_POLY",
+          "default": "32'h0000_0007",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_INIT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_XOR_OUT",
+          "default": "32'h0000_0000",
+          "kind": "parameter"
+        },
+        {
+          "name": "PARA_CRC_REF_OUT",
+          "default": "32'd0",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MIN",
+          "default": "32'd2",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_MAX",
+          "default": "32'd32",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W_DFLT",
+          "default": "32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_CRC_W",
+          "default": "((PARA_CRC_W >= LPARA_CRC_W_MIN) && (PARA_CRC_W <= LPARA_CRC_W_MAX)) ? PARA_CRC_W : LPARA_CRC_W_DFLT",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_DATA_W",
+          "default": "(PARA_DATA_W == 32'd1) ? PARA_DATA_W : 32'd1",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_KEEP_W",
+          "default": "(LPARA_DATA_W + 32'd7) / 32'd8",
+          "kind": "parameter"
+        },
+        {
+          "name": "LPARA_AUG_W",
+          "default": "$clog2(LPARA_CRC_W + 32'd1)",
+          "kind": "parameter"
+        }
+      ],
+      "ports": [
+        {
+          "name": "i_clk_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "i_rst_n_crc",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "i_data",
+          "dir": "input",
+          "width": "[LPARA_DATA_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "i_keep",
+          "dir": "input",
+          "width": "[LPARA_KEEP_W-1:0]",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "i_valid",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "i_last",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "o_data_ready",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "o_crc",
+          "dir": "output",
+          "width": "[LPARA_CRC_W-1:0]",
+          "type": "logic",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "o_crc_valid",
+          "dir": "output",
+          "width": "",
+          "type": "logic",
+          "unpacked": "",
+          "line": 46
+        },
+        {
+          "name": "i_crc_ready",
+          "dir": "input",
+          "width": "",
+          "type": "wire",
+          "unpacked": "",
+          "line": 46
+        }
+      ],
+      "instances": [],
+      "lines": 151,
+      "child_modules": []
+    }
+  },
+  "unreachable_modules": []
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "depth": 2,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 1,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus2_core11_metastable_seed1.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 19,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus2_core11_metastable_seed19.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 97,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus2_core11_metastable_seed97.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 1,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus7_core2_metastable_seed1.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 19,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus7_core2_metastable_seed19.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 97,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus7_core2_metastable_seed97.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "synthesis",
+    "seed": null,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus2_core11_synthesis.log"
+  },
+  {
+    "depth": 2,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "synthesis",
+    "seed": null,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth2_bus7_core2_synthesis.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 1,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus2_core11_metastable_seed1.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 19,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus2_core11_metastable_seed19.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 97,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus2_core11_metastable_seed97.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 1,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus7_core2_metastable_seed1.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 19,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus7_core2_metastable_seed19.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 97,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus7_core2_metastable_seed97.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "synthesis",
+    "seed": null,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus2_core11_synthesis.log"
+  },
+  {
+    "depth": 16,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "synthesis",
+    "seed": null,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth16_bus7_core2_synthesis.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 1,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus2_core11_metastable_seed1.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 19,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus2_core11_metastable_seed19.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "metastable",
+    "seed": 97,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus2_core11_metastable_seed97.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 1,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus7_core2_metastable_seed1.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 19,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus7_core2_metastable_seed19.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "metastable",
+    "seed": 97,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus7_core2_metastable_seed97.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 2,
+    "core_half": 11,
+    "phase": 3,
+    "branch": "synthesis",
+    "seed": null,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus2_core11_synthesis.log"
+  },
+  {
+    "depth": 1024,
+    "bus_half": 7,
+    "core_half": 2,
+    "phase": 1,
+    "branch": "synthesis",
+    "seed": null,
+    "tests": [
+      "apb4_register_contract",
+      "apb4_crc_profiles",
+      "apb4_dma_long",
+      "apb4_cdc_irq_reset"
+    ],
+    "log": "depth1024_bus7_core2_synthesis.log"
+  }
+]

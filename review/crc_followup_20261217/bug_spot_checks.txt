@@ -1,0 +1,3 @@
+BUG-001: divisibility predicate matches in 7967 data/chunk pairs and byte mask matches on 257 values
+BUG-002: five result-valid registers have one reset/set/clear process with explicit priority
+BUG-003: legacy checker wrapper has no procedural logic, instantiates m_crc_check_compare and has no HIE-02 finding

@@ -1,0 +1,252 @@
+{
+  "metrics": {
+    "M0": {
+      "branch": {
+        "raw": 96,
+        "hit": 91,
+        "unreachable": 5,
+        "open": 0,
+        "coverable_upper_bound": 91,
+        "excluded": 5,
+        "adjusted_total": 91
+      },
+      "expr": {
+        "raw": 127,
+        "hit": 127,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 127,
+        "excluded": 0,
+        "adjusted_total": 127
+      },
+      "line": {
+        "raw": 56,
+        "hit": 56,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 56,
+        "excluded": 0,
+        "adjusted_total": 56
+      },
+      "toggle": {
+        "raw": 1740,
+        "hit": 1740,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 1740,
+        "excluded": 0,
+        "adjusted_total": 1740
+      }
+    },
+    "M1": {
+      "branch": {
+        "raw": 162,
+        "hit": 148,
+        "unreachable": 14,
+        "open": 0,
+        "coverable_upper_bound": 148,
+        "excluded": 14,
+        "adjusted_total": 148
+      },
+      "expr": {
+        "raw": 147,
+        "hit": 145,
+        "unreachable": 2,
+        "open": 0,
+        "coverable_upper_bound": 145,
+        "excluded": 2,
+        "adjusted_total": 145
+      },
+      "line": {
+        "raw": 90,
+        "hit": 89,
+        "unreachable": 1,
+        "open": 0,
+        "coverable_upper_bound": 89,
+        "excluded": 1,
+        "adjusted_total": 89
+      },
+      "toggle": {
+        "raw": 6598,
+        "hit": 6596,
+        "unreachable": 2,
+        "open": 0,
+        "coverable_upper_bound": 6596,
+        "excluded": 2,
+        "adjusted_total": 6596
+      }
+    },
+    "M2": {
+      "branch": {
+        "raw": 148,
+        "hit": 134,
+        "unreachable": 14,
+        "open": 0,
+        "coverable_upper_bound": 134,
+        "excluded": 14,
+        "adjusted_total": 134
+      },
+      "expr": {
+        "raw": 155,
+        "hit": 155,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 155,
+        "excluded": 0,
+        "adjusted_total": 155
+      },
+      "line": {
+        "raw": 106,
+        "hit": 106,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 106,
+        "excluded": 0,
+        "adjusted_total": 106
+      },
+      "toggle": {
+        "raw": 6866,
+        "hit": 6866,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 6866,
+        "excluded": 0,
+        "adjusted_total": 6866
+      }
+    },
+    "M3": {
+      "branch": {
+        "raw": 186,
+        "hit": 170,
+        "unreachable": 16,
+        "open": 0,
+        "coverable_upper_bound": 170,
+        "excluded": 16,
+        "adjusted_total": 170
+      },
+      "expr": {
+        "raw": 181,
+        "hit": 181,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 181,
+        "excluded": 0,
+        "adjusted_total": 181
+      },
+      "line": {
+        "raw": 138,
+        "hit": 138,
+        "unreachable": 0,
+        "open": 0,
+        "coverable_upper_bound": 138,
+        "excluded": 0,
+        "adjusted_total": 138
+      },
+      "toggle": {
+        "raw": 7822,
+        "hit": 7538,
+        "unreachable": 284,
+        "open": 0,
+        "coverable_upper_bound": 7538,
+        "excluded": 284,
+        "adjusted_total": 7538
+      }
+    },
+    "M4": {
+      "branch": {
+        "raw": 186,
+        "hit": 138,
+        "unreachable": 48,
+        "open": 0,
+        "coverable_upper_bound": 138,
+        "excluded": 48,
+        "adjusted_total": 138
+      },
+      "expr": {
+        "raw": 237,
+        "hit": 183,
+        "unreachable": 54,
+        "open": 0,
+        "coverable_upper_bound": 183,
+        "excluded": 54,
+        "adjusted_total": 183
+      },
+      "line": {
+        "raw": 126,
+        "hit": 108,
+        "unreachable": 18,
+        "open": 0,
+        "coverable_upper_bound": 108,
+        "excluded": 18,
+        "adjusted_total": 108
+      },
+      "toggle": {
+        "raw": 8480,
+        "hit": 7272,
+        "unreachable": 1208,
+        "open": 0,
+        "coverable_upper_bound": 7272,
+        "excluded": 1208,
+        "adjusted_total": 7272
+      }
+    },
+    "merged": {
+      "branch": {
+        "raw": 754,
+        "hit": 657,
+        "unreachable": 97,
+        "open": 0,
+        "coverable_upper_bound": 657,
+        "excluded": 97,
+        "adjusted_total": 657
+      },
+      "expr": {
+        "raw": 739,
+        "hit": 683,
+        "unreachable": 56,
+        "open": 0,
+        "coverable_upper_bound": 683,
+        "excluded": 56,
+        "adjusted_total": 683
+      },
+      "line": {
+        "raw": 492,
+        "hit": 473,
+        "unreachable": 19,
+        "open": 0,
+        "coverable_upper_bound": 473,
+        "excluded": 19,
+        "adjusted_total": 473
+      },
+      "toggle": {
+        "raw": 26202,
+        "hit": 24708,
+        "unreachable": 1494,
+        "open": 0,
+        "coverable_upper_bound": 24708,
+        "excluded": 1494,
+        "adjusted_total": 24708
+      }
+    }
+  },
+  "functional": {
+    "hit": 739,
+    "total": 739
+  },
+  "passing_databases": 142,
+  "rtl_manifest_sha256": "310a5a71c5ae6ddb9ca013394befd7ca7df8f404fd093c7d81b22199e5e3a4ab",
+  "excluded_points": 1666,
+  "campaigns": [
+    "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\004_CRC\\verification\\sim\\verilator_crc\\runs\\20261216T204355.142118Z",
+    "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\004_CRC\\verification\\sim\\verilator_crc\\runs\\20261216T205148.124453Z"
+  ],
+  "approval": {
+    "gate": "G5",
+    "approver": "Nguy\u1ec5n Qu\u00e2n",
+    "date": "2026-12-17",
+    "rtl_manifest_sha256": "310a5a71c5ae6ddb9ca013394befd7ca7df8f404fd093c7d81b22199e5e3a4ab",
+    "audit_sha256": "ec36ad9fd8e925a68469f1feced6ce690f76423f643dd3c825f1645965d5d3a8",
+    "functional_bins_sha256": "e741fdc4652b327ba6aea5a7db9c7fbfaafba3c53395eadb1dbcaeeff2c3d396",
+    "excluded_points": 1666
+  }
+}

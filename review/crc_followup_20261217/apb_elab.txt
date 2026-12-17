@@ -1,0 +1,5 @@
+binary enables of m_crc_apb4: none
+CONFIG default: 0 findings
+CONFIG all_off: 0 findings
+CONFIG all_on: 0 findings
+RESULT: 0 findings in 3 configurations, 0 errors

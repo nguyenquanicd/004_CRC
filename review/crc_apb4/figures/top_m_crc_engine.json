@@ -1,0 +1,51 @@
+{
+  "title": "Children of m_crc_engine (m_crc_engine.sv)",
+  "out_name": "top_m_crc_engine.drawio",
+  "layout": {
+    "allow_crossings": true
+  },
+  "nodes": [
+    {
+      "id": "PIN",
+      "kind": "start",
+      "text": "inputs of m_crc_engine"
+    },
+    {
+      "id": "I_u_crc_gen",
+      "kind": "block",
+      "text": "u_crc_gen\nm_crc_gen"
+    },
+    {
+      "id": "I_u_crc_check",
+      "kind": "block",
+      "text": "u_crc_check\nm_crc_check"
+    },
+    {
+      "id": "POUT",
+      "kind": "end",
+      "text": "outputs of m_crc_engine"
+    }
+  ],
+  "edges": [
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_check",
+      "label": "i_check_crc, i_check_crc_ready +6"
+    },
+    {
+      "src": "PIN",
+      "dst": "I_u_crc_gen",
+      "label": "i_clk_crc, i_gen_crc_ready +5"
+    },
+    {
+      "src": "I_u_crc_check",
+      "dst": "POUT",
+      "label": "o_check_crc_valid, o_check_data_ready +1"
+    },
+    {
+      "src": "I_u_crc_gen",
+      "dst": "POUT",
+      "label": "o_gen_crc, o_gen_crc_valid +1"
+    }
+  ]
+}
