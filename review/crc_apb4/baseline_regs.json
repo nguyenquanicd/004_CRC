@@ -1,0 +1,10 @@
+{
+  "module": "m_vlsit_csr_crc",
+  "prefix": "crc",
+  "async": 0,
+  "ip_version": {
+    "major": 1,
+    "minor": 1
+  },
+  "registers": []
+}

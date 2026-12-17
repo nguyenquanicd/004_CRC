@@ -1,0 +1,104 @@
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:129:19: Blocking assignment '=' in sequential logic process
+                                                                        : ... note: In instance 'm_crc_apb4.u_core_rst'
+                                                                        : ... Suggest using delayed assignment '<='
+  129 |         sim_cnt   = 0;
+      |                   ^
+                 ... For warning description see https://verilator.org/warn/BLKSEQ?v=5.053
+                 ... Use "/* verilator lint_off BLKSEQ */" and lint_on around source to disable this message.
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:134:21: Blocking assignment '=' in sequential logic process
+                                                                        : ... note: In instance 'm_crc_apb4.u_core_rst'
+                                                                        : ... Suggest using delayed assignment '<='
+  134 |           sim_rs    = f_sim_next(sim_rs);
+      |                     ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:135:21: Blocking assignment '=' in sequential logic process
+                                                                        : ... note: In instance 'm_crc_apb4.u_core_rst'
+                                                                        : ... Suggest using delayed assignment '<='
+  135 |           sim_extra = int'((sim_rs >> 7) % 3);
+      |                     ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:141:23: Blocking assignment '=' in sequential logic process
+                                                                        : ... note: In instance 'm_crc_apb4.u_core_rst'
+                                                                        : ... Suggest using delayed assignment '<='
+  141 |             sim_cnt   = sim_extra - 1;
+      |                       ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:149:21: Blocking assignment '=' in sequential logic process
+                                                                        : ... note: In instance 'm_crc_apb4.u_core_rst'
+                                                                        : ... Suggest using delayed assignment '<='
+  149 |             sim_cnt = sim_cnt - 1;
+      |                     ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:181:19: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  181 |         sim_t_now = $realtime;
+      |                   ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:182:42: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  182 |         if (sim_t_edge >= 0.0) sim_t_per = sim_t_now - sim_t_edge;
+      |                                          ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:183:20: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  183 |         sim_t_edge = sim_t_now;
+      |                    ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:187:24: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  187 |           sim_rs       = f_sim_next(sim_rs);
+      |                        ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:188:24: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  188 |           sim_pick_new = sim_rs[16];
+      |                        ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:189:24: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  189 |           sim_n_win    = sim_n_win + 1;
+      |                        ^
+%Warning-BLKSEQ: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:192:24: Blocking assignment '=' in sequential logic process
+                                                                               : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+                                                                               : ... Suggest using delayed assignment '<='
+  192 |             sim_n_old  = sim_n_old + 1;
+      |                        ^
+%Warning-UNUSEDSIGNAL: rtl\m_crc_apb4.sv:38:23: Signal is not used: 'i_pprot'
+                                              : ... note: In instance 'm_crc_apb4'
+   38 |   input  wire  [2:0]  i_pprot,
+      |                       ^~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.053
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: rtl\m_crc_apb4.sv:66:17: Bits of signal are not used: 'w_bus_result'[103:32]
+                                              : ... note: In instance 'm_crc_apb4'
+   66 |   logic [103:0] w_bus_result;
+      |                 ^~~~~~~~~~~~
+%Warning-UNUSEDPARAM: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:29:27: Parameter is not used: 'LPARA_TYPE_DFF2'
+                                                                            : ... note: In instance 'm_crc_apb4.u_core_rst'
+   29 |   localparam logic [31:0] LPARA_TYPE_DFF2  = 32'd1,
+      |                           ^~~~~~~~~~~~~~~
+                      ... For warning description see https://verilator.org/warn/UNUSEDPARAM?v=5.053
+                      ... Use "/* verilator lint_off UNUSEDPARAM */" and lint_on around source to disable this message.
+%Warning-UNUSEDPARAM: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:30:27: Parameter is not used: 'LPARA_TYPE_SYNC2'
+                                                                            : ... note: In instance 'm_crc_apb4.u_core_rst'
+   30 |   localparam logic [31:0] LPARA_TYPE_SYNC2 = 32'd2,
+      |                           ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:31:27: Parameter is not used: 'LPARA_TYPE_SYNC3'
+                                                                            : ... note: In instance 'm_crc_apb4.u_core_rst'
+   31 |   localparam logic [31:0] LPARA_TYPE_SYNC3 = 32'd3
+      |                           ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:38:27: Parameter is not used: 'LPARA_TYPE_SYNC2'
+                                                                                   : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+   38 |   localparam logic [31:0] LPARA_TYPE_SYNC2  = 32'd2,
+      |                           ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: rtl\../../000_Common/rtl_lib\m_vlsit_afifo_cell_sync.sv:39:27: Parameter is not used: 'LPARA_TYPE_SYNC3'
+                                                                                   : ... note: In instance 'm_crc_apb4.u_fifo.u_vlsit_afifo_rd.u_sync_req.gen_bit_cell[0].u_vlsit_afifo_cell_sync'
+   39 |   localparam logic [31:0] LPARA_TYPE_SYNC3  = 32'd3
+      |                           ^~~~~~~~~~~~~~~~
+%Warning-SYNCASYNCNET: rtl\../../000_Common/rtl_lib\m_vlsit_rst_sync.sv:38:16: Signal flopped as both synchronous and async: 'm_crc_apb4.u_core_rst.o_rst_n_dst'
+                       rtl\../../001_AsyncGrayFIFO/rtl\m_vlsit_afifo_rd.sv:139:10: ... Location of async usage
+  139 |     if (!i_rst_n_rd)
+      |          ^~~~~~~~~~
+                       rtl\m_crc_parallel_full.sv:221:10: ... Location of sync usage
+  221 |     if (!i_rst_n_crc) begin
+      |          ^~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/SYNCASYNCNET?v=5.053
+                       ... Use "/* verilator lint_off SYNCASYNCNET */" and lint_on around source to disable this message.
+%Error: Exiting due to 20 warning(s)

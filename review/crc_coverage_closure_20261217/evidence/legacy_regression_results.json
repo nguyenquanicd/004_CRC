@@ -1,0 +1,2480 @@
+[
+  {
+    "config": "M0",
+    "method": 0,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "4d415dd5a4013a350928a8888a4cc86a9e16de7d69127dcd028fbad1bf3a0597",
+      "simulation.log": "fd8a9c1e33d5cbfce53d34dc50fad6022d844fa342e286916742bffd831d74f0",
+      "simulation.resource_usage.json": "0b0b80e66f94468f043ab70b9713e00566120bd707190cba996ec890ee3271d9",
+      "vectors.txt": "db151a16d2738143a5a00328c21f6eada4022039e3735b7a9b105a4ba39a9c1f"
+    }
+  },
+  {
+    "config": "M0",
+    "method": 0,
+    "case": "t_crc_duplex",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "c0fa81ddc0d8d9aae2d50df226466e004d140990acc858aed2e7a9fd1425f9ab",
+      "simulation.log": "a47e6fd793bcf6df423f05f895cc2aab4ec578fbda9b1c2a99ca77c454d20daf",
+      "simulation.resource_usage.json": "636aeb65d70ddfcdc8b9867c80e1e17a717a84a2d8964959c4f00e09b9b6bcc2",
+      "vectors.txt": "376584e2f9705accb540707eaa9e3a10fb65bfc68228d87cf4266959af09cb25"
+    }
+  },
+  {
+    "config": "M0",
+    "method": 0,
+    "case": "t_crc_duplex",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "01c7182a2b14651765b30e60dfb4a00914b77ce8864d04db135386c2f81bae23",
+      "simulation.log": "b5433635d6455935af19b2fa14c5b7942bbbc9c606e3494be7b9d691b23b7dc2",
+      "simulation.resource_usage.json": "aa95f35a684c618008d5eb565b35e3325219dc9543ef80b742150a46a80468c9",
+      "vectors.txt": "9bc4c6b93e4eaba2d5c55f5349e4ea0d12ebe3221257626901b17efc59c61b12"
+    }
+  },
+  {
+    "config": "M0R01",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3c2b121114e2d2011cea38ba4ab6e44ab11617f3226f2bede2b39e763d0cb478",
+      "simulation.log": "e990210dcaaaebb9043570764729349aa92db12db57ad4d6690bdbd143e312db",
+      "simulation.resource_usage.json": "052d952bdff887376ccaf1a02db9b28118fc0003a4968dddae1b12d69ac929d4",
+      "vectors.txt": "7aad51c191b972c7f4b8efcfdc3f60b231fdeccf73167d079c75a6804f0e9c35"
+    }
+  },
+  {
+    "config": "M0R01",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "957103d44ff2b060bbeccee7dde8dd5ba3cb42184454f653877eb24f86af8edb",
+      "simulation.log": "d78bc0ae3117a7b03ce1f2f397b9e0685c3e99579bdaa34c7ab84770496d0a26",
+      "simulation.resource_usage.json": "dc83e831846be1c388445435f79720d76daf2ef8d144f9145cb545e0f7e4a924",
+      "vectors.txt": "d22e5db19ff179eaea01987e27facbe3f26d0f524d894aa22c5e1f9858f15aac"
+    }
+  },
+  {
+    "config": "M0R01",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "6b267626e7915bc6d88ebe18f8d9f4bd140e2ab77da5b8aa600eeaa033fc6e04",
+      "simulation.log": "0a2548f91226f06660fa315aa5fc6585163a7026c3a92a93b50a88538c094ad6",
+      "simulation.resource_usage.json": "c045db378b327a8354480d01a45f8dd6f9f214a89f74faf14c9cb69f6493cc64",
+      "vectors.txt": "099b49ac3ab589dde788a8c67518620ad965334cb2eb00d8213dd2f99b25e7e9"
+    }
+  },
+  {
+    "config": "M0R10",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "62fe56936bd107963768f6a9efec941eee7314701fc68c92c85f6244ecd895d5",
+      "simulation.log": "9b257a385c4cd55ccd9a4290b0cf0f0b28d483fe335e77dee8f8b514c8eae8f7",
+      "simulation.resource_usage.json": "f1714475e6900277e267abcccb7ea8d398913dee79f827bfe0f7f4cc50d50de4",
+      "vectors.txt": "65c54022ec6be0ee29d7aabffc41d6e349f93cf9604909ea66a1796001a9bf5f"
+    }
+  },
+  {
+    "config": "M0R10",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3e8dd8bf2295c7e81df53515eeca807b3d0077e68c6a3375f420b2cf2ae70aea",
+      "simulation.log": "c30e70eb9c94777b6ebdd28c21f54d06d905bdf0c0e6b33daffe164a234ca1b9",
+      "simulation.resource_usage.json": "8d10043983b1f1864c2c9f96e6f91ec7a85d0ec4a5a588a1d93a83a62c87cd32",
+      "vectors.txt": "1bbb46709a571d1c182858c3c3028bfecfd24a00308980006e897bf162421eb2"
+    }
+  },
+  {
+    "config": "M0R10",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "2ba2e0473bb59aa328cef44214f5032d0e879fadf653a8c55ee00982ffa540b7",
+      "simulation.log": "8f7cc215d90f2c2009ab6d6031ce6b8c3aad621a3f1b623ca6394d5125e850b4",
+      "simulation.resource_usage.json": "0269fcc6e5c27b4e3b797d0818c4586cdb680c04e0a791d1fa7279b801efc231",
+      "vectors.txt": "0ca39b3b818cdd3eaca162bbaac192409458b95c444a90bcd4c211178fb21a03"
+    }
+  },
+  {
+    "config": "M0R11",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3259919cfe4afabdb3fb270d40021c799317a4bac62bc55029d379239c497171",
+      "simulation.log": "52f01edf120aeeea1854574c99c81bbcd23bcd8abe48fa1543e0053136f8e390",
+      "simulation.resource_usage.json": "364edd1e76ee2c9aecbeeb1282280ed4c35c81b151d92ec557f1f3d48f54d8d8",
+      "vectors.txt": "d1cfe9dd1bc00196122439634a6c0c754db56e40cd618c317c5e424af72a9a81"
+    }
+  },
+  {
+    "config": "M0R11",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "9a9b711ca7319dce316f95005bd380b06d1ab6a0fa08c774c639d79eb80b9380",
+      "simulation.log": "d019d5e2b469bfbff6c3cbe1b1b327f5667006498edbfccb6ee23484db0a1846",
+      "simulation.resource_usage.json": "bad09e62a224ab9a4ab6a8c8a95f7365af2f496e34d4965d01b6d7a61b41e2c5",
+      "vectors.txt": "a31a40a0269eb25ea11ba2194da6e265c26e6e6cdf9319abe72e5fd999d8d2bb"
+    }
+  },
+  {
+    "config": "M0R11",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d9ba39801aa4bef14a8556b36b47a83aa819e838aa5dc34f1041e796f42299d3",
+      "simulation.log": "b7b3080d923d3ade42ee40b3e74f18a8fa99280a7f7f549ab7d71dd4000c8fc4",
+      "simulation.resource_usage.json": "16ca73cca7fe03e6bce83b9590fd85f7faa01f861a3956c47c4dd8ab781abe29",
+      "vectors.txt": "ac0c13e0246b7599207c76285ec396aef1586d08e82be86af4e855d2a2a5b8cb"
+    }
+  },
+  {
+    "config": "M0R11",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "c94c3c757b09e794a67142a6bde904c6ad82985730b74ea220b772fae91abe00",
+      "simulation.log": "38b76ce9eaacc24abc2b52033d15f91e8a2c9db0b9f1a31c7cc4fa4f4c0c3795",
+      "simulation.resource_usage.json": "011ace4b34acb20dff46528fc261d5dbfb607fb6048f719bb856c7232d64eba9",
+      "vectors.txt": "d1cfe9dd1bc00196122439634a6c0c754db56e40cd618c317c5e424af72a9a81"
+    }
+  },
+  {
+    "config": "M0R11",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "c94c3c757b09e794a67142a6bde904c6ad82985730b74ea220b772fae91abe00",
+      "simulation.log": "0dd990098b7e232779ba918b7bc984e5f26add18d3b32218b564e9dc897eb4c3",
+      "simulation.resource_usage.json": "f97b47d68c31b07a4a5c62dd504c66a4752eb34056634d786fef543172660746",
+      "vectors.txt": "a31a40a0269eb25ea11ba2194da6e265c26e6e6cdf9319abe72e5fd999d8d2bb"
+    }
+  },
+  {
+    "config": "M0R11",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "c94c3c757b09e794a67142a6bde904c6ad82985730b74ea220b772fae91abe00",
+      "simulation.log": "da75c0673cbaccd36db82f8d139134a209268677c7a5a5b7e79d63df61ba231f",
+      "simulation.resource_usage.json": "73a50948206ffa31eb6cadaafba79ca4ee7b9affe2a8f82c2e8e54602bddb8e9",
+      "vectors.txt": "ac0c13e0246b7599207c76285ec396aef1586d08e82be86af4e855d2a2a5b8cb"
+    }
+  },
+  {
+    "config": "M0W2",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "01c5ba0fb15fb291b4bce4759498d0aab88da0944ac125310744fdbcbee622de",
+      "simulation.log": "2f8ee21426fbddf2b93237951b571ea2628d1b085a749189faf32ba2acea9cf8",
+      "simulation.resource_usage.json": "a0a4594555037af2a3513bc98dbe9360779e88b8d1a070938c172ff0bd4d49f7",
+      "vectors.txt": "e5cfcb2fd15e2202625f0d9a56bebac8563c3407410588518856764b0dc3879d"
+    }
+  },
+  {
+    "config": "M0W2",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "7845bca6c55a43bba1e30bf05fb8eb04449179097cac9406bfbdff3584cac2f9",
+      "simulation.log": "043960c4a68379ca9654331c9348617e6f662dcab52a4423a2e61e820731c845",
+      "simulation.resource_usage.json": "1858810aa91d9533171ee77b63e8522f9ff42beb830cb5b27360c7dc9199cef8",
+      "vectors.txt": "a75d5b401fcd2699ee7b911870c17af66b2dd5ab1705887eda815825b110adb8"
+    }
+  },
+  {
+    "config": "M0W2",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "915f1d25be7fd5c903757ed184f6a6ff3b824e98397b58773cf6b50674b8d00a",
+      "simulation.log": "b7bbe0b8e23932d34ee5993c8e2775e8461aa8da9da239e58c38647451531553",
+      "simulation.resource_usage.json": "8e16db412ee615add351ea35f1ac3c20d7f6dad5bbb00363d4e91857416cae4b",
+      "vectors.txt": "2688b36e53105df83b69655813893f0c9fdc20d216fc54f9139ba25100e9fc8e"
+    }
+  },
+  {
+    "config": "M0W32",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "86f528c85fe4cd62431fe878c3d222ad059293e17143b1cc822d86e4ca5baac3",
+      "simulation.log": "6a3e12d6d0411c32cce3b54acb1af5c811d98eebad22d22706f32ac780b02b96",
+      "simulation.resource_usage.json": "f39b9b1ff9510c245757ace9771d5e857456c3a4514a0af3b480d8cab0093384",
+      "vectors.txt": "d29f79a33d742434651bf162689e1456c6c1e3729f6347ad66f2f13eb5c3b6a3"
+    }
+  },
+  {
+    "config": "M0W32",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "5c2a38d1f01cc6d79ffa79425df4c98ea6f7ced59038c252b7e13ea2edcfa448",
+      "simulation.log": "5e2027d48c2b05e3d81b0c2335d002fe41ff230b4f99667785881cdd9997db58",
+      "simulation.resource_usage.json": "5f56491da89b914cf4821b116ceb0c073662fa1b2a28002c1b23676eb0bf5bcd",
+      "vectors.txt": "5cd079e0b5a544bf1af787046eaa4527002b30212909774551dbdedf2fab56d0"
+    }
+  },
+  {
+    "config": "M0W32",
+    "method": 0,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "598b72ba34976a49b4135493f2cf9f3c24a5052a82a6899f696286748f18ab7e",
+      "simulation.log": "eb6429c337a107901770a2cf7a748d034b9503c76af9b2daae4697fb7a72de93",
+      "simulation.resource_usage.json": "0e54390680a925496ce67a162e00b970a734f361466f69d4c71f26eb32ba4613",
+      "vectors.txt": "d493c6287ea2d84da55e75c78825c57ebe0fe3271f502666ba613a89d80cf3c3"
+    }
+  },
+  {
+    "config": "M1",
+    "method": 1,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d00866e9dcac55da8ad033db13bd177b1b0071dd51b5be3e9b6a6b921093f1ce",
+      "simulation.log": "b58be87b12b4291f44cc9e6845a8ac0619b267e2dafd1f1cadbaac9e4886173a",
+      "simulation.resource_usage.json": "939ead51f2425be704e8b6a6db116655493c1191c358941229a40dba8aff2325",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M1",
+    "method": 1,
+    "case": "t_crc_duplex",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "fbb12d04adc96a77f79cc37902b64792db8301a624fd4f4ef7ed261e18d9eb62",
+      "simulation.log": "03fab5cbc6ea3f053e4f0a1b35ca133d6efa79bc9f963b21ed5ca4e95cac898d",
+      "simulation.resource_usage.json": "0b28fa44e9ab0f2ae0171c422c56455f96a3fdf726bd37c8618f90ccd09f63bc",
+      "vectors.txt": "d3f024c601952f965ee1112854d6b9d4f657b797126dd00b1466efd664961d25"
+    }
+  },
+  {
+    "config": "M1",
+    "method": 1,
+    "case": "t_crc_duplex",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "77a0f572c2c563539084c73db5ccdd4a2855b20f2076efcadb0af9d8852ff906",
+      "simulation.log": "4836ac8fd153c8773b682fb040ee5a95391a7b1ed84fc40d3a91c9dac38367ea",
+      "simulation.resource_usage.json": "de6901b172748166f77d619ec23bbf2fc2bcc7cd60bb878ad1e303364a985285",
+      "vectors.txt": "32c9eb0d14a9bcb693adeec83e8f322fbd7163d92e83aee645b88ffed1dd56d1"
+    }
+  },
+  {
+    "config": "M1R01",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "605611683627f16c71766880d1ad456f4121ab6d16d485edc4073d1471504689",
+      "simulation.log": "d26fa72ef24fe3916821605d01ae9a4ee56d660d29ef54912e8982e771414f41",
+      "simulation.resource_usage.json": "3e5251ece484b12949822952c74111e7a94695514bff616f1b422ff3fbbe365f",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M1R01",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "9fb0ed2146210c278e6724421d8320823aba15e1cdd41c8db48b262b30a54e87",
+      "simulation.log": "f60cf50ac5e5f3f7710f02118353efef0c20cdf12e192d546b138edcc0cd231d",
+      "simulation.resource_usage.json": "6a6e193261c762fd909e9287dab2d6b1c796a07939be84238f49abd48ad7d676",
+      "vectors.txt": "d839893f183d63425461a93b5801a1e70b9f4a5ca0b409261bf411217e50bc9c"
+    }
+  },
+  {
+    "config": "M1R01",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "8a1978124c1c1f97b884041204bbcb409b4c806d01cb35ddb1405eb4d50ae0ea",
+      "simulation.log": "2111deab5d2569207361ebc7ae43ac21160922d3376ac677a70c67fef419d897",
+      "simulation.resource_usage.json": "6c453797d6ccbd24238ca9db606b161354632884f5479137a114907d270679dd",
+      "vectors.txt": "981989099e6f14b14f1ca20e910a24e3ba0b6587e5b28844a2c1151486445e56"
+    }
+  },
+  {
+    "config": "M1R10",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "666d8eef78c2c7ca35ae3caf04d24a428297ff3e6f615ef95b0d92fa2128a114",
+      "simulation.log": "c3e5eb7b89b7c91f728a40742ed06622f1161c20d6384f7b935a1ed70a04e11d",
+      "simulation.resource_usage.json": "547a8a93ffdfe705896ac46260afb0bf4088a8e9bb27682d41f96b884f555f94",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M1R10",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "9c210d39180d6a7b7f2dbaa770a633167d367830cf9cc12ed6cec16163fdd6a0",
+      "simulation.log": "1106ebec44861d40f5a860a11938d9002d74b57ba1d066841a0a11e0a335ebec",
+      "simulation.resource_usage.json": "b3b7baf5492fa288f6de84af7b7dc00cb456a3a07c47b40be1ee1c8f415c990d",
+      "vectors.txt": "42bd69f1c169397dfae2d7d902ba9a8f2e5163f21afbee9d3d1e66c9502e9234"
+    }
+  },
+  {
+    "config": "M1R10",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "6dca798b556d03da976a00fa62bcff9b25a153c235ab4d8b011c3ece92263e26",
+      "simulation.log": "fb41efe10f150b1c1507ac49509c3b14a098da4a1bb0532a1178a2c54cb8a7de",
+      "simulation.resource_usage.json": "83366ffb5e3a1c18bd6f3bb7c7ff9e797f7ab2c831dd0d358606d61de628fa3a",
+      "vectors.txt": "2edccf039631be2f25af4dca65f87f59b0daddc4cd0f6f4f687a26e8a3ee7a08"
+    }
+  },
+  {
+    "config": "M1R11",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3c535ffb1163bd0949833adfedae59fee24f0f78e0b025563d9e2a2572d78750",
+      "simulation.log": "76f9d6fc9a5180bc3a217a9dffba5c6b5e98ebd748d34d3d1368ab8f087adbeb",
+      "simulation.resource_usage.json": "a684f2eb966441195ae50ec21b6d1d4051e2a55cf6c90897dc3c59759b8baf92",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M1R11",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "56ef1b5ec2f68de301b651ea0bdeef0cdb39e608b71849d7d457719e470c18e5",
+      "simulation.log": "d5f9b3a6583cda1599c6772830dff0061bb32532b386a65954c75f0340567002",
+      "simulation.resource_usage.json": "8901d4d42d5e9aa432edd07d89d428eec6a6856d28b9c0f12b4c749039719feb",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M1R11",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "7cc9cf3e69db7617cd094b623c99c03d1e0e8cf9f57c4a40719bf9ef66f63307",
+      "simulation.log": "bea045dec7146d05bf041ab05d8a0ef4a3b6277ede9258927bac14dbb4af9fcd",
+      "simulation.resource_usage.json": "a888b590f01ee581d0076037d62d685de83cf841fb44ca22d4b253795df82d4e",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M1R11",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "466b6efd2858a208e4bb419c99805edf9b5dcf3b9ceade620e000bd55d174b56",
+      "simulation.log": "7f5213c9148b2e9788e66310398ec478edf36874640bc62ea637463a35a17bb0",
+      "simulation.resource_usage.json": "0ffea735e9b79f560c1400a8dc44c27351ed3007091eb50aecc1733b3b500218",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M1R11",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "466b6efd2858a208e4bb419c99805edf9b5dcf3b9ceade620e000bd55d174b56",
+      "simulation.log": "bfd15f6fab1762bb5adc03430de47fab7eba31479be2573aec43f5329cab16a6",
+      "simulation.resource_usage.json": "66aa7859148efbcd4cca5174ed5efbd24c6760b0c5f91f4026fdc4aaf7a47bf4",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M1R11",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "466b6efd2858a208e4bb419c99805edf9b5dcf3b9ceade620e000bd55d174b56",
+      "simulation.log": "2d3a7789e93b241d22a9c24dda2298e7600fea9a2ab70ba23ca6b94cc6479a57",
+      "simulation.resource_usage.json": "c79c1d7231a5f334a721bb405217729ac1beb7ef12c730907a6870dbec4b72c0",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M1W2",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "c0124c744d4baa0ff7e4cd7f3797ebba839cd00d0692631c9f4a668af06ca01a",
+      "simulation.log": "d4992c372c2ab020ab9464dba9c4f6423d8aea29a64753b1c347035277633a31",
+      "simulation.resource_usage.json": "f70346e835417513ec816da786da2fed922290efc4fe54b08d97721e525e9e31",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M1W2",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "f07f7192b62aec20bcf768cfffc904225cfd0dbd6e69c5f24bd3dff263a6c1c8",
+      "simulation.log": "4509b95491165ab068cac9e1a0fd62261c708dace7a4bb48b068218738f0121e",
+      "simulation.resource_usage.json": "0e59f6cd57b856961af1e9c049c6344ae4c3d712012096fc4873938b725cbd7d",
+      "vectors.txt": "2cf8dc6e3e03b7f3e3ca417b8a23939c97b76aa5846c87cf2d8d8c8308106181"
+    }
+  },
+  {
+    "config": "M1W2",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "2244b6a7479481193cebf1f5a723ebd807408650519f3c0bce1272db6a8cb225",
+      "simulation.log": "b7853b67076d514b4c4da9d5c70b27595e92024f5155356c1a527ddddf72eb8a",
+      "simulation.resource_usage.json": "f72ac089dc581bd823ef100012bfe789da0954c8ce1f367cfe63af2ee94c363e",
+      "vectors.txt": "f2b4d52621c46603dea8d39e33cc43905785238eb24c5dc3bc3973e98702c4d9"
+    }
+  },
+  {
+    "config": "M1W32",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "ab35664ac350c0836ffdc556471703ca91d2054a147b3a17af9ce719c06fc1d1",
+      "simulation.log": "84e4fbdd7f0e5bb095378710db79a2c9b6eaea2dc5c875b4cd8e54b0240f5da9",
+      "simulation.resource_usage.json": "ed67cea65fc395c2d855ae232a28503bcf90b39ffed72f19db515e910ab1df9e",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M1W32",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d4e7046ee20c0b8ae7b91e43cfe74c904d5defd4c28f2183331f24374d34600c",
+      "simulation.log": "d35eb5ca0e00df93418129fa7f5baf31d9db7e0d92ce534b8702e2ee5f9f3637",
+      "simulation.resource_usage.json": "788c9d1c5a5ab623738f185a5115e6195e65d6cf27ac4fb304f081e700fadb09",
+      "vectors.txt": "4894d749bb75b018a786eb1af002ae8b1de09660c0fb2b73e50c30e4e0abd574"
+    }
+  },
+  {
+    "config": "M1W32",
+    "method": 1,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "52376a81b17519d9376f488d1a662acd8aafdc31c3cc3831e643e3afe3a1c721",
+      "simulation.log": "4b4506fec4dcd0b41d8d67e7be787c429b5ced7f1a89bbec6ba764f7f7a77142",
+      "simulation.resource_usage.json": "11aa26e922b3c20d0f782a9f1ac06837019b9588d593704c475d3df368ffaecd",
+      "vectors.txt": "945eabd9243a71beccb38caf7d2d4ad54fe861be86cd7e6a4b58f1826af132dc"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "2ecee69f5da8368d9fefd66bd4ec1071ff5ea2a393544815ed4fa85801271aa3",
+      "simulation.log": "166ce2728f2cb4ba85a67a44e25b513d5fafabf0463cfba899cea6d6dc840b45",
+      "simulation.resource_usage.json": "0e627bd22d2e7d7aff329f38378cfd26c7dfb22f975382007600e36d6bc7e258",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "cad94240c151e1b0786ef2f12c0e90a336d2a566b5b0d9260b4f252f58a825fb",
+      "simulation.log": "091288daab50e463a0c3acfca51094df8e831abe8392d7011956ebb926a6c245",
+      "simulation.resource_usage.json": "9ae3286925122b4e49fe40f837e98c1fe2635ee94a8a9ef02682624277aa9e27",
+      "vectors.txt": "d3f024c601952f965ee1112854d6b9d4f657b797126dd00b1466efd664961d25"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d44e863888c119eeefa9bbae27b33550b962605fe2c87c3a3ffd6ac69436646e",
+      "simulation.log": "1fd723b63bb131d05fd751cef4b9dce562580886fe1c75062e1fc2664081eadc",
+      "simulation.resource_usage.json": "fc42601b77cab55580a66f7b3404eda37fc4216e34b6bca96acbe18424231f96",
+      "vectors.txt": "32c9eb0d14a9bcb693adeec83e8f322fbd7163d92e83aee645b88ffed1dd56d1"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "crc",
+    "result": "killed",
+    "first_failure": "FAIL chk_crc channel=0 cycle=2 expected=0 actual=1",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "simulation.log": "02c00c26df684eec4d0425de3cd917d044f08746c12d194a3aa102f4a8a5d12a",
+      "simulation.resource_usage.json": "4b356869af15f6720fdb819ac66f927b45c3fdd2b41f844f9605ba09a591cd89",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "compare",
+    "result": "killed",
+    "first_failure": "FAIL chk_compare channel=1 cycle=2 expected=1 actual=0",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "simulation.log": "7d4f9f077f92f78b22441b0186d410a4bfc61a526f87a0d76e41e8e8a9cbb49e",
+      "simulation.resource_usage.json": "af039258642d49b79f82858079d2695e1d241a5f7143e0d933de02898f941b63",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "stall",
+    "result": "killed",
+    "first_failure": "FAIL a_result_holds channel=0 cycle=3 expected=0 actual=1",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "simulation.log": "d4a26dc334be13bcac3ca8daa4d1b1027fe999e17cc04e198ba67b8f7ff59007",
+      "simulation.resource_usage.json": "e6746f65110f987f848a4308525ef38bb10596262b1db12c6a06d9828779c6e3",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "missing",
+    "result": "killed",
+    "first_failure": "FAIL chk_latency channel=0 cycle=2 expected=1 actual=0",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "simulation.log": "464a87eae943e724547334ee3ec2ace66361ef75f55dc60b34c8b47a9f33c8d6",
+      "simulation.resource_usage.json": "0fbfb7ae0be5e6d6ad6397c02689d09b1185fee4f88657648bf557767c4cef5b",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M2R01",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "a66a101a1f7f61f0878780a3a3b2ef9fb7b7ed9231c870ee49608e89f5626304",
+      "simulation.log": "4123eed81825a6ad6f24b8031517bd99fe4c03f37f94a892551b17627237cac0",
+      "simulation.resource_usage.json": "8d7490ab547c5eae134699b9d0c925b551edeb091e8195ac8475aae797dda9a5",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M2R01",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "bb74af0690fb1cbd802277d2457d72eb01c6a12aad1ae7457297fdd0f02a90d6",
+      "simulation.log": "7e2ab69d4cdd6303b721b3ee5db087cbe21539d02dd3164487b0fcbf7d275ac9",
+      "simulation.resource_usage.json": "fb5f353694bb8e7bdc3f4408d04cdbfe9606853a8e000d5eebbb2d4b5da47aa0",
+      "vectors.txt": "d839893f183d63425461a93b5801a1e70b9f4a5ca0b409261bf411217e50bc9c"
+    }
+  },
+  {
+    "config": "M2R01",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "86cbfde6f7056d25ba3c651e11e1db24657eb988b0696f31f37a22314e2a244a",
+      "simulation.log": "acd8e66a7f541579109a2eb979af5b2de8fdb978b30eba59c1ecc06c3241b57a",
+      "simulation.resource_usage.json": "2b27fea26f026538aecdad2950088a8f0cae817259130fa3ac022b571f4710e9",
+      "vectors.txt": "981989099e6f14b14f1ca20e910a24e3ba0b6587e5b28844a2c1151486445e56"
+    }
+  },
+  {
+    "config": "M2R10",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "ec72da04d637336c3a0c6048988540143459ce4e2c8c5cb671d5d2934ac62e5d",
+      "simulation.log": "ea173495cfdb4ae8c41d9fcf0b1f1c95f0adceba6c9e22057f573b4f6098ec02",
+      "simulation.resource_usage.json": "35db9ce1d4a8137b1963f84f3d12c48a233c6a224b7d1b48907de2de8493ceb9",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M2R10",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "aabc7909b0c425609c7d2e2dcae63ba5e8d01eca6efb582a9621d4da892164f5",
+      "simulation.log": "0b516c8791c72272a220e038edb91bfe169dc1a08d163c2097d197ba11ceb210",
+      "simulation.resource_usage.json": "c8e21610dbc2a500f2d91e5588c7c847e7a7766dd209e3fc86feca5660de78ae",
+      "vectors.txt": "42bd69f1c169397dfae2d7d902ba9a8f2e5163f21afbee9d3d1e66c9502e9234"
+    }
+  },
+  {
+    "config": "M2R10",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "0074777f80cecb2771310827a3e5bb06ac5e74aa8890b3986563668eb5cfa2af",
+      "simulation.log": "66139ae5f7cbca1cfc3ad2ccbd4766d4b5f517241b53701a10ea500105dcf025",
+      "simulation.resource_usage.json": "c6593381d09d5bd30bb188ae3243d2bbf675c02288c4f6ad7e43cc1828148ebc",
+      "vectors.txt": "2edccf039631be2f25af4dca65f87f59b0daddc4cd0f6f4f687a26e8a3ee7a08"
+    }
+  },
+  {
+    "config": "M2R11",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "49a904d04f1a66008a67dda51a1b783f9eb7f3218f7b0fc97f7e0c3f7a2552aa",
+      "simulation.log": "51504273b7c3d4bcde28bacecf8c7d172795a4d4b715d09a856fac57bb802d80",
+      "simulation.resource_usage.json": "111c786c3b54ea9d59217df1917779dcdfc85c6529f9fcc7f48a589acfa93fd1",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M2R11",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3416860897a2861c39da670d620e2c4f69b5bfe1151b5aefd949850c31e9ed55",
+      "simulation.log": "c71c88d0af4f0fc7b41b709b2fda5e21e9198e1e879041bea448aefb17fee8b6",
+      "simulation.resource_usage.json": "209681219333845d8c0d025a383d7d13ae5e9e04ea0b65db8c97c195166a9e10",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M2R11",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "5f7de296a02617e7446ac91267753000dc4a0c27674c69f7f5601bed4f027b0e",
+      "simulation.log": "20f4db6058fb622a633e78c69bfd7c9a040322b7f3bb550214094f786bfd7c2a",
+      "simulation.resource_usage.json": "add61ce5c6a0dafd3721f040955d2993f1a4e63eb83d6ff8bec547040c4281f0",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M2R11",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "02e4092a6a7fd77ddfe08d97379c7855e58c926c46af1f1b539b052e84fae403",
+      "simulation.log": "1adba90fbf6d50425629bdddd12b3bfeb3588791ca1f05487dcd0d2bc6e6a744",
+      "simulation.resource_usage.json": "64ea0cc1d6ff50cc6fee5f2c2defca4c6a62a2e1dad655f4b134846a63e8e356",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M2R11",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "02e4092a6a7fd77ddfe08d97379c7855e58c926c46af1f1b539b052e84fae403",
+      "simulation.log": "88f97acf9e23c613b6881cbf8b46e74ab85e87bc37be65f9dbabe83843516ba6",
+      "simulation.resource_usage.json": "5a3241b6100adaecfe83c53c47c83a9d760a51c5f51673fd471a11e8898f7eb4",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M2R11",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "02e4092a6a7fd77ddfe08d97379c7855e58c926c46af1f1b539b052e84fae403",
+      "simulation.log": "d37c45c8ad8e0026fd6c2eb75ab247d756d8615a268a14d21de4e7ce9f6495ad",
+      "simulation.resource_usage.json": "0081c8f80572e440e255f3f893a62e4926b04e8124ce0f8a74b49184c1141315",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M2W2",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "da04f49a0d6431d86690f0bd1009911659034bd8deb89017e50b2ff9f65340c0",
+      "simulation.log": "43572cb0dc7fe1f077fd31dbc32e86ec53d11b8f8d4179d977623c7decfae033",
+      "simulation.resource_usage.json": "4304073ec6297b19940b797803b135a3e41b76de651e905007223a51537e9970",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M2W2",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "0596be03cabd43e4a5fcb7fd9123048f8d03b6c22bc06400129f93b4001d6845",
+      "simulation.log": "1cfe1877984dced8a050d1634b38ab8bb3c49490fbe5632eb3c701598581b819",
+      "simulation.resource_usage.json": "4d77e45cd70f873aa1aab8a7d01da9a603e65f5b8472f4cba4a1443c1cb1fd63",
+      "vectors.txt": "2cf8dc6e3e03b7f3e3ca417b8a23939c97b76aa5846c87cf2d8d8c8308106181"
+    }
+  },
+  {
+    "config": "M2W2",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "ad7a1d464c11a0efc5a440f5280d2f3d1656f8bf64ea9821c2908d6c2f35386a",
+      "simulation.log": "c89f2b55296b653c9152f32ba69541b2bf99bfcf0ef23a598af9fd002257125e",
+      "simulation.resource_usage.json": "e289ca0a747dfd5c113eef9193bae06a9037cefcab39e3c9ed8ef8b9f88d4826",
+      "vectors.txt": "f2b4d52621c46603dea8d39e33cc43905785238eb24c5dc3bc3973e98702c4d9"
+    }
+  },
+  {
+    "config": "M2W32",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "694e04d7ab3cabf473a26d232fb315735fa64a2e6e5400f6ea31b7a661b4d402",
+      "simulation.log": "f359825870b3f7fca29613bb99ab4b2686460d7e0221ef0ff6811386750c05a8",
+      "simulation.resource_usage.json": "54a4bc329fb5f93bc40278c6d346d06a86792e0158ecd1f7b44f5a1fdb8f2059",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M2W32",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "0d711528382931fa830a57111f4d0d09f4bb707d7890906d50c217142f2a34b0",
+      "simulation.log": "28bcf4b5b564af486ab74e7e695626cf89aeef08e41112fb48c4acd021961b6c",
+      "simulation.resource_usage.json": "b9796174ae87e0f74a5aa57beb3a6c083076fa80bb4c50a7f287ac586d87eb74",
+      "vectors.txt": "4894d749bb75b018a786eb1af002ae8b1de09660c0fb2b73e50c30e4e0abd574"
+    }
+  },
+  {
+    "config": "M2W32",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "837866bce0b5b9c05ffe643210f39374bfee697326c836967ced5d398ec98eea",
+      "simulation.log": "b11dea59f75e2163f4629a438373ef1fd73d883480eab9a4479833bdfacf632a",
+      "simulation.resource_usage.json": "dba662781c3c9410ab117705274aac9ba298e87682d431665079743243b7b91c",
+      "vectors.txt": "945eabd9243a71beccb38caf7d2d4ad54fe861be86cd7e6a4b58f1826af132dc"
+    }
+  },
+  {
+    "config": "M3",
+    "method": 3,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "dda27a08ae98658a8c0ca149e84eedbc9d4ffef840139cbfb9771fc0470f4518",
+      "simulation.log": "95594b9f070afc33fed4e9c8d4b9ab7e42f0510b508aec755c4967408f934ca6",
+      "simulation.resource_usage.json": "24f28c59b8041ce9919459967a05d8df24c15add069f58d31c487a724ce2d27a",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M3",
+    "method": 3,
+    "case": "t_crc_duplex",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "9433fd13889d894032376879997daae94bc7a602e42367b831b11697250d7d81",
+      "simulation.log": "c4ff8732e1fac4fb4f30c4ad7d26c657f5dd7b7987135e73434a2945d184d27e",
+      "simulation.resource_usage.json": "6ad98098e3af5f6e52804f99fd2f7e304b97f5bb2ce977b1513635f89ea64a65",
+      "vectors.txt": "d3f024c601952f965ee1112854d6b9d4f657b797126dd00b1466efd664961d25"
+    }
+  },
+  {
+    "config": "M3",
+    "method": 3,
+    "case": "t_crc_duplex",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d7fe039fbf8ccf8b0c6b0539f50489add666185dc0afa331dde2f778d87d01f2",
+      "simulation.log": "cbbfe894e7b96801a84905a7dc7cfad902fc28891038a3253d2ba7d7f651e7f8",
+      "simulation.resource_usage.json": "5b647dbd5a9c275028d983afa97c20d5b4245e2c01fb3ba6e550862b3da19d30",
+      "vectors.txt": "32c9eb0d14a9bcb693adeec83e8f322fbd7163d92e83aee645b88ffed1dd56d1"
+    }
+  },
+  {
+    "config": "M3R01",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "7a98b5fabd54ca0d00c9a5576ead37c236ce68dc5fe07121d55aa5d963e9e389",
+      "simulation.log": "4f4d22c39e637ed25a3c22b033b206dc437482e9492052a27a1cdbbc7e55e1e3",
+      "simulation.resource_usage.json": "0117cbd89319c096981bc67b9693d7bb846b256eb1078da82861a06ee6738150",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M3R01",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "1bc876e6937837dd7ff53dff5ad46e821c2d26d2936a9f5fd960fd0393463657",
+      "simulation.log": "3871f09b04afa3a0855efbf05daf7b359b651fd3ce1c741cfd755cda90e8e1c5",
+      "simulation.resource_usage.json": "dcfa1850bb0e07a2c87b704c801e7c4e3bac23a4b53be6edc58f80f8826027af",
+      "vectors.txt": "d839893f183d63425461a93b5801a1e70b9f4a5ca0b409261bf411217e50bc9c"
+    }
+  },
+  {
+    "config": "M3R01",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "93821eab9d9479e8c0e63bf764bd958b3cc12808dd54b24c7c67536bbb9621e1",
+      "simulation.log": "85f2da972bd6c395e3cb63129d6e921e7912d038e549c55760517c8a0cd83fc8",
+      "simulation.resource_usage.json": "a28013c20b8233baab1b792ee90ec76e79d65b04aae4f5439ab571db55e79fe7",
+      "vectors.txt": "981989099e6f14b14f1ca20e910a24e3ba0b6587e5b28844a2c1151486445e56"
+    }
+  },
+  {
+    "config": "M3R10",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "4ad1582ace52c57766d58f80d48de718eab8b1b91d643ed3ea78d71214a2211b",
+      "simulation.log": "754e05ca08dc379f96305c637b2f2d7aa75773be5de14ceaffe04d647136db90",
+      "simulation.resource_usage.json": "f8e03beaeca5a4aedf9b2290199cfc0fd3940cdc982fe388a0cd31a355cb1983",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M3R10",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "f606755318b09a210596f28f40156844fe9e9c22e72f5f3c56aea54443527f85",
+      "simulation.log": "d76e451b51f2f42bc9585d7530d62e5a77f6fbafab389f2caebb5377c16272ba",
+      "simulation.resource_usage.json": "f915958b575ecfd3c702dfb1149535288ef31b7fd5920f9eeaf700dc3d501a22",
+      "vectors.txt": "42bd69f1c169397dfae2d7d902ba9a8f2e5163f21afbee9d3d1e66c9502e9234"
+    }
+  },
+  {
+    "config": "M3R10",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "154866aec1bbfd43bbf24db256c9791db376dc73bec2ba5fc165065d75216280",
+      "simulation.log": "1d2d5d2a389badf9822e8fad7e8de9ceefc945107a698fab499819987ac575e6",
+      "simulation.resource_usage.json": "228e71b5346461c4b358361ca9d35326f50481e12770dbb975ee8d445ef1d393",
+      "vectors.txt": "2edccf039631be2f25af4dca65f87f59b0daddc4cd0f6f4f687a26e8a3ee7a08"
+    }
+  },
+  {
+    "config": "M3R11",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "11e6d9c313bd8c618783c16a57c6b90ea831b40351cb37aff2ab9f8b96bfd99d",
+      "simulation.log": "fe85d350810c16749ccd176b7b91848ba3fa70cc0196ad5fe90e23f370386eb2",
+      "simulation.resource_usage.json": "0bf7116656c742ecdac6d6a1cc83079aeee3dde0619258fd373094d563c660db",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M3R11",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "853c6d444926e9edb8cb0dc4807896f1fdbc66434270eee54bfcd7df318d383b",
+      "simulation.log": "54b950c4559471313a50dd3e5825fb2ab28eda51ef15c25598f6f9b3981dc4a7",
+      "simulation.resource_usage.json": "8d4615ac0f36c333877eac2a07d88f9b8e0be77efbf7f839d4f2bfa3e7efc8f6",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M3R11",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "a92841c6e236b3e021f4588878ad7d7425890aa81fa20c52d39ced01f380f60a",
+      "simulation.log": "384ce1724bbfdbc0c83fc2598789e76ca7fca0857c6eee963b6f8c7782a0c759",
+      "simulation.resource_usage.json": "64fff4735520e77713932cf5b8074375516e687a8a7138889f717fa079a0da45",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M3R11",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "7617184cc4dc771b5b425eb958bd20c26eb5182618ff9694238c548c8467d613",
+      "simulation.log": "092ffc175a88cda4d87b0bdce1df858223d79e6af1afbf6580885b814951ead6",
+      "simulation.resource_usage.json": "b3ed28b40998e675f851f52699eab5f3198b74ed1fc9e59a997b297e2a45b1f0",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M3R11",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "7617184cc4dc771b5b425eb958bd20c26eb5182618ff9694238c548c8467d613",
+      "simulation.log": "cbb536e545b0a62a83f692748cdfcf6b0de3841132a2cdf8110d2b5df6dabfc6",
+      "simulation.resource_usage.json": "6038d9fa1caec9571e07f90ade988f5c3453370230104787780e7eab68e19d36",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M3R11",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "7617184cc4dc771b5b425eb958bd20c26eb5182618ff9694238c548c8467d613",
+      "simulation.log": "9fe705cc1899aa06562381df4b91b90f99c8860a05fe70937ed28a22cf47069c",
+      "simulation.resource_usage.json": "cb3c8552e259395bd0fd791ab294c83047311b9f1da9f8e5ac4fa472dc405599",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M3W2",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "209a86cc2d1cc51f38478c86588070d54937ed88c459f8744c21ed86582017eb",
+      "simulation.log": "2cb2565355e0706d3aeee1924ae2a56ff07a6cb5b6fc45997f4cdd89dc4f4463",
+      "simulation.resource_usage.json": "f8285e46c56aca64c262909f0e149c5a514985330bd7fad34c7f2652423d66fd",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M3W2",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "8bacf81c15007c69f4f638bf64196c5b82cc61ff573eeea7b378d2e2bb9c56ae",
+      "simulation.log": "299cf270392cb0e9c3487f649441673230e93136d6219f319cb7fb0472db3466",
+      "simulation.resource_usage.json": "aef1c97b2f8a159791b313f9ca690e65472e530e8e12329f6d2cbce9d0674f13",
+      "vectors.txt": "2cf8dc6e3e03b7f3e3ca417b8a23939c97b76aa5846c87cf2d8d8c8308106181"
+    }
+  },
+  {
+    "config": "M3W2",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "e7a55becf04fccb8564df91e53580074f1abf536709abd5a43feab22a8afc8ee",
+      "simulation.log": "1664def1ee845c3fd9a87c5a434c039e4ed4a156d5048c486ed9eeb1fc91c1d4",
+      "simulation.resource_usage.json": "3f1a7ccdffe6f0037f2ffd7f0a99312fd7aaf9f36897557b8de5cf555284cc72",
+      "vectors.txt": "f2b4d52621c46603dea8d39e33cc43905785238eb24c5dc3bc3973e98702c4d9"
+    }
+  },
+  {
+    "config": "M3W32",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "45360568d3b5da8e829707977a73e31595d1c4e37a20ea745bfd2d5a19b4981b",
+      "simulation.log": "aefba01110ef02cdd49ecaaec9a56ab62256bb33a23d23cdf8e5383d42e7454a",
+      "simulation.resource_usage.json": "6d52c6d94d481eed32b6a841f3021fc8e974c4fce468f974f10f7d8eb5f55ed0",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M3W32",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "b528e039d2b803de8bb4f3d1cbd05198c55e1682d78ecf9bbd0e9cf9be16b287",
+      "simulation.log": "5a6f39843d9ff65fd5cbcd114f677415163f95b248e9eda1e15bd0709106d20f",
+      "simulation.resource_usage.json": "2f52c5c03fc55d1216b6fe7776366fc495b7c72741bc1e1677f23bd53a3107f7",
+      "vectors.txt": "4894d749bb75b018a786eb1af002ae8b1de09660c0fb2b73e50c30e4e0abd574"
+    }
+  },
+  {
+    "config": "M3W32",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "2028352253b13dca80051bd97d710b970300861f9be6b7e7422fd117c73b7643",
+      "simulation.log": "e2493dc86597b5db6833c271a81642646e2db97bf9e9ef5ddd0e82f24c4c5194",
+      "simulation.resource_usage.json": "effc540456714ceeafcda77c0f6c83acd495fe3a604484d832a7a118a2958d69",
+      "vectors.txt": "945eabd9243a71beccb38caf7d2d4ad54fe861be86cd7e6a4b58f1826af132dc"
+    }
+  },
+  {
+    "config": "M4",
+    "method": 4,
+    "case": "t_crc_duplex",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "f3a1c247a447e40ff4a866c9de705d33e7fbf95596916e052cf555e1c7af0bdd",
+      "simulation.log": "19122f1cb5b076a92362a770708f1eff29f571871e84991c89644f91c4113607",
+      "simulation.resource_usage.json": "7da31c8301c8b98428ed915dc1dc483c43f9c67b8c430508f577e1c52b83b5ec",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M4",
+    "method": 4,
+    "case": "t_crc_duplex",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "a331ace8642bd447376fc8fc3f8f413ad85455e6cc5c0e45021d71ac821c4dba",
+      "simulation.log": "42c77b7fa8f032a62cf9f41405dd78a77f12b6444cd8748eec82cf9f464f619d",
+      "simulation.resource_usage.json": "290c85df03b55fbba262aa526b17d70204efc7553994495f2c215cb2f8ba1212",
+      "vectors.txt": "d3f024c601952f965ee1112854d6b9d4f657b797126dd00b1466efd664961d25"
+    }
+  },
+  {
+    "config": "M4",
+    "method": 4,
+    "case": "t_crc_duplex",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "dcc590b0edf9ec00a825f79e3e97255a24e45d97fda3a7e7f15e4e75632d60c2",
+      "simulation.log": "2c51e6a431bd8925b827af29f688c6407c1544fec8241139d7ca9244a54e488e",
+      "simulation.resource_usage.json": "bc217ebc6c31584f0cd494547b722fa6954b868daecf34f23c996dd58d79b31f",
+      "vectors.txt": "32c9eb0d14a9bcb693adeec83e8f322fbd7163d92e83aee645b88ffed1dd56d1"
+    }
+  },
+  {
+    "config": "M4R01",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "db453e77cd68ef8c5dfc6ecfb876879ffc5d5284c1832227de1de37da6010d37",
+      "simulation.log": "2de1a06a6da1a9633d63853d041b98fe9d46fb88b190fb376a948ea5181d1e9e",
+      "simulation.resource_usage.json": "1aab59e4fd6662c10236030ed7aa10dfbc9dc1a4ca1c4d0e4fdc4557bb9751ca",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M4R01",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3a317193ab1128e56a30e2cd5911c1699199975c17858b0b60924372630de01a",
+      "simulation.log": "b3b95bc90faeabfca5b833bae9adfc71255a4748976deff3123b2494332d9eae",
+      "simulation.resource_usage.json": "5283094eabf4fe633eb654a9814f1a15da05c3085b5fd96979b1f62a671af920",
+      "vectors.txt": "d839893f183d63425461a93b5801a1e70b9f4a5ca0b409261bf411217e50bc9c"
+    }
+  },
+  {
+    "config": "M4R01",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "2889520f2b484954e838712f255ae236d7151069ec933e72e15bd40651097c56",
+      "simulation.log": "b1530b39cddd1ba9f0caf42ad97fb1c236a1931cdda507a33f9c7dbaf87ea843",
+      "simulation.resource_usage.json": "d221a2bf5e3be2eb4f1f948cd3d56deb3b0b5b0a4cf6b63c78a0e68979a901eb",
+      "vectors.txt": "981989099e6f14b14f1ca20e910a24e3ba0b6587e5b28844a2c1151486445e56"
+    }
+  },
+  {
+    "config": "M4R10",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "868b9e120bf4eb65368725f05247754152f0492f5ef36b5e872f453738dd25a2",
+      "simulation.log": "280791fdfb8f6ecc46469dbfde12d883ad5f8808c70abc3c8f9d4e47554c8854",
+      "simulation.resource_usage.json": "0980b17a8a694275e77a10bce0535c26f47a94ca590d41cf6d0b59da83455c5b",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M4R10",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "ad2342346a16564665427e96779623c708208a4ce2c0ddf731aeb9c95a2b45f7",
+      "simulation.log": "9d7aa0b05290070302d14944d53ac1ed3011388e937072164fe288c8bb178fa6",
+      "simulation.resource_usage.json": "a085cd16bc53b267ba443973f6f1cf8ff2769b6f5fbfea201c56616b8a8986e7",
+      "vectors.txt": "42bd69f1c169397dfae2d7d902ba9a8f2e5163f21afbee9d3d1e66c9502e9234"
+    }
+  },
+  {
+    "config": "M4R10",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "837bb323ae5e1e9da7ada3f8dd42fc69cc02df6286179ad2f17898e6297d95df",
+      "simulation.log": "619788ef7232c08cb74b5b11b21c699ba6bc2c360113be21d6094763b0a8014d",
+      "simulation.resource_usage.json": "f81318efc312198965c819fc7453e53523cfc619aac58339a284204692194d1b",
+      "vectors.txt": "2edccf039631be2f25af4dca65f87f59b0daddc4cd0f6f4f687a26e8a3ee7a08"
+    }
+  },
+  {
+    "config": "M4R11",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "c278161a80f6e8fe35ee53889e7413279af4759a58a6662ff895ba727254528f",
+      "simulation.log": "2b8d6fe3cb518cb0ca632ecfd97d1c9ba358d87a34ddfc020b5beb5e46f48576",
+      "simulation.resource_usage.json": "a4f21658bc13a5e8ce674f366e3c25b8acbcd419f0046f9b185de6ffdb700c93",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M4R11",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "192206d91cfd5dfd5c0b0250c4f8afd7c2a8b9284fe79c702da30baee9ce6293",
+      "simulation.log": "889d0b802b30a0045dd6aa25d998b7f3ad8598c191e7e6a3d4ff4d914abadb97",
+      "simulation.resource_usage.json": "968fe5ce03c7a0354d82c2a530d62e47b67dd1e3f6f7dab5a22dd02cd6dec10c",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M4R11",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3e77ee539d616e88c57bcbb04d62c2305b77dbf8cb98f3d33488ab710c7bbc78",
+      "simulation.log": "2d34834000ad925228a7dc73dc761274a9b9c06df52afc2e8714725737b311dd",
+      "simulation.resource_usage.json": "604f2f0cce7573a8bf067bd1ea356254aa58f34cdbfca4bcf6d10d24307c4aae",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M4R11",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d57d2b4c61d15ecb29484fe7ac8883bff6be726071dc3652c7e212f2d28bb14c",
+      "simulation.log": "43bdd9b3bcbe03f888e37337f40e057d8412a6646897f6fedabc468aced8c31d",
+      "simulation.resource_usage.json": "013fef3ee8fdf195d32a94fd091387965a97b0ea73a04fd16ce454125d114fab",
+      "vectors.txt": "0dd598d7121cd9328f2fe3416935105ad1d99d47dacab4610feabfda6a9af6bf"
+    }
+  },
+  {
+    "config": "M4R11",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d57d2b4c61d15ecb29484fe7ac8883bff6be726071dc3652c7e212f2d28bb14c",
+      "simulation.log": "1d764e0f050bc160eeacfc5c68f1b7586fe8397835f1be01606762fbf067b80e",
+      "simulation.resource_usage.json": "3dd03bba902f1b7338e96f87de762ba3a99cc38829f29fcfa099acecd48449da",
+      "vectors.txt": "cc2798d392daaed9329e15b275e02308d8c0a01cb056f1103ab84c0f8ccba613"
+    }
+  },
+  {
+    "config": "M4R11",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "d57d2b4c61d15ecb29484fe7ac8883bff6be726071dc3652c7e212f2d28bb14c",
+      "simulation.log": "c3b0a281d191b50a55ecfbac62ab9604a6e3f87b393a3eed00a3876749ea9f64",
+      "simulation.resource_usage.json": "1f61b16a9807e2ce0543c6ac2edeac49db700b15fde9900e88bec9a0860799b7",
+      "vectors.txt": "45e681b6d4c4256437ad720d1703b7aa5e05bd049784f02c5ea1f3ccd8cf5e10"
+    }
+  },
+  {
+    "config": "M4W2",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "74fdc0d5626df5785daa333937e871b33c78adcfe0014d6b5f90fb16ba819310",
+      "simulation.log": "a40fe623b93054eee7ca4029e4af7a68c44bb5d17ece96ff1a89bdb8ee7687fa",
+      "simulation.resource_usage.json": "320c6ef8ced16238fddfbbbb75dd383a91a4e3705be6c8960b80fba03e25abaf",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M4W2",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "b463fb08795b9784ed48dd5358b1be11f2e5fc4146ec50993ad277045ec39d41",
+      "simulation.log": "e05c48e79eb9277a33e26ecf3c54682ee19b63a272ceca390e84fd920a7d0f1c",
+      "simulation.resource_usage.json": "bee4d97549344c75ee26684abbaa77039ac4423810e61cc244b3472322fad4bb",
+      "vectors.txt": "2cf8dc6e3e03b7f3e3ca417b8a23939c97b76aa5846c87cf2d8d8c8308106181"
+    }
+  },
+  {
+    "config": "M4W2",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "a52714b61c2248ef4b0f216f93c74495a5a0ae20198eff0e8518f4fb89814830",
+      "simulation.log": "ff83881ba5bc9001c1b1b4bfdafceb3c6d79a5dea852f0a25ed09f83ba7da365",
+      "simulation.resource_usage.json": "9973a441962ad77728b8f41c37ca4d17d5737d587d56f821bec82034bf2c678e",
+      "vectors.txt": "f2b4d52621c46603dea8d39e33cc43905785238eb24c5dc3bc3973e98702c4d9"
+    }
+  },
+  {
+    "config": "M4W32",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3868d5e8ae82bdb4cc2413bf915fe613a80551ebc848ff9dd1735dd3ba1e3dfc",
+      "simulation.log": "c42700e1c026412553f3b9c3209a0b8db1dcd7c4e5edc2d17c35fa66271e95ce",
+      "simulation.resource_usage.json": "7b5f792b7dbd03ff8f9cb6cda03a78db1b74c6952626403867fbf76861499be3",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M4W32",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "4653de624a831b55501a8c1cb13cff6eab8e93c31b7049918bb4375489079755",
+      "simulation.log": "49473a1dce649d5fa2572142eb2e6a5b34d407c227b4466bdbeb2e94b7de531c",
+      "simulation.resource_usage.json": "ba9e50e382436a22ca27deea823bcbd042d9d75cc7b3ce592cc516826be81601",
+      "vectors.txt": "4894d749bb75b018a786eb1af002ae8b1de09660c0fb2b73e50c30e4e0abd574"
+    }
+  },
+  {
+    "config": "M4W32",
+    "method": 4,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "9c26b9808286de7625ba2453178a26b4e276a386c3e68e2ece3bc1eeec107950",
+      "simulation.log": "05c8a3394558fad2fc1cf46760a56e2455301b464d126782eaa5ce96a175b1c3",
+      "simulation.resource_usage.json": "963fb1ea667c868dd8fb92cfdeb817bf2a672ecb80accbbc9a6aacdaabae1982",
+      "vectors.txt": "945eabd9243a71beccb38caf7d2d4ad54fe861be86cd7e6a4b58f1826af132dc"
+    }
+  },
+  {
+    "config": "M3W6D24",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "442798e4cced97449201ffaf051caede81978233b72fcdc6cb8ab16bcffdf6cf",
+      "simulation.log": "1aa2742905cd929953816d8cbcad26cee34f06cbb3c2ace5a1c7b9403cbe020b",
+      "simulation.resource_usage.json": "ce98b547652bed19b8e4bc3a34f1c7c9451eb3f111e2044711e092563d97ea68",
+      "vectors.txt": "209841e4dc65ddd84ae8c226b5531149ddccd3dd5844c08fbc111517639a2433"
+    }
+  },
+  {
+    "config": "M3W6D24",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "97375b7af898ce7cb825291bf3914f5f16c98762ad9d73572f68c9b1927ddc3c",
+      "simulation.log": "37bf9b70185dd25abe6f561e1522e77bf78fee3f69f35eb47a9aa4d61c6223e7",
+      "simulation.resource_usage.json": "4205039ca5e038ec2e6d1860bfff843dbf82ce2ed9a8ca14fc2c31a3cc3f91be",
+      "vectors.txt": "fe6ea5598f7d00372011a0afe9e1834d355c2bf9cbd2a54244880d8783a466b2"
+    }
+  },
+  {
+    "config": "M3W6D24",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "e5e35b1b2cfb041fbcd8dcf5e64f5734266a2f712b863df981d3a7451127c8ec",
+      "simulation.log": "95d8dcbc276aaf0ef6da4bf8a2b5f6ff54a725a118ea26511ea1839e34fcc4b7",
+      "simulation.resource_usage.json": "12050fac408a062fe8f457be8e4fc689b2c5dfa4e75af670370debce1c0bc10e",
+      "vectors.txt": "6a153a3965ef17126eccf8199052e00d9818b353f43bddaf639ac282be5da3ea"
+    }
+  },
+  {
+    "config": "M0",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "a74db65a4c92a20248b5133d011d249b135c381a22a6632b02aa73aa3d8a4a69",
+      "simulation.log": "d09202c7aa3acdcb51517d0b2e1edf655b715eb8f959e520465447e7cb135b32",
+      "simulation.resource_usage.json": "eabec1ddacbcb0f2bebf2e6d9dd5308c60f315f0614b18d1911a6c5c638cb08d",
+      "vectors.txt": "db151a16d2738143a5a00328c21f6eada4022039e3735b7a9b105a4ba39a9c1f"
+    }
+  },
+  {
+    "config": "M0R01",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "b7f726a84a6022a1b6930db5fc9099b5c5e87bbff516432945f4e6fe6300ee58",
+      "simulation.log": "144560e9856d07685311826e662e66a3a16a99d0811484caf8c0112e5a1f412f",
+      "simulation.resource_usage.json": "e056d666250133eb62df44d2633521ccb0b6bd07f60fb1da8f006a904c8034d0",
+      "vectors.txt": "7aad51c191b972c7f4b8efcfdc3f60b231fdeccf73167d079c75a6804f0e9c35"
+    }
+  },
+  {
+    "config": "M0R10",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "7ce5cf2b8667c6d8fe7de3b40b88cc53e64e37f7ef3c22659aaaea99d4fd1468",
+      "simulation.log": "b667faf2ffec22c3b837056dd1257cf3dfcd5318d9f6f7188711f34f0f99fb41",
+      "simulation.resource_usage.json": "4dea08d5565b1571524c033245a573a38ae6c121ef21d50995ecddf0b9e58266",
+      "vectors.txt": "65c54022ec6be0ee29d7aabffc41d6e349f93cf9604909ea66a1796001a9bf5f"
+    }
+  },
+  {
+    "config": "M0W2",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "bfda48bc5da9fece246971e30a8c95fefbb8173c0a9530ba754264f438354a90",
+      "simulation.log": "a5e45430709aa487dc4dc61e0cd446c046143a1f6f1bc027fdf9e7ad3609524b",
+      "simulation.resource_usage.json": "07266c36d4da6afb3b9ab03fe3bbdc540b04473991a759e6c75b763b890a7c66",
+      "vectors.txt": "e5cfcb2fd15e2202625f0d9a56bebac8563c3407410588518856764b0dc3879d"
+    }
+  },
+  {
+    "config": "M0W32",
+    "method": 0,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "cac9c09c4d8a2713b65c2bffc2e29ad53a81c891a173c4d16ecd73bef2334401",
+      "simulation.log": "07a3a55da7e3395b98f5d6af0263b7ad4b0defd63a1d6bc9e1375459dbbaa05c",
+      "simulation.resource_usage.json": "5a67370a8d3bd71c4b1acc02fc6b02f38029441c3b1cb5260d2a08470da5609e",
+      "vectors.txt": "d29f79a33d742434651bf162689e1456c6c1e3729f6347ad66f2f13eb5c3b6a3"
+    }
+  },
+  {
+    "config": "M1",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "341f9ecbf8e4965b86c0c0befe22cf183160607283fe4f1f3b398a34bc9080b6",
+      "simulation.log": "e515ba884fc6888d95d009c9315254eb45d1abe579afd8534f6383fdaa4d1348",
+      "simulation.resource_usage.json": "1e13be0342a13bb4b5eab3baed15f312063c2eaa7b3718501170e04a088ec5b0",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M1R01",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "9b491e6f71eb50aaab763360dcaf9fa8d35ef329a755bbc04b1d5919b142edd7",
+      "simulation.log": "74f073f7819bb52ea41e0c09094da584ffd1873b973f08402252487ff39dd5d0",
+      "simulation.resource_usage.json": "07fc52bf365961b07a6e67aaccd0d2c5cefc54a2522d69165687302fd22bbc33",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M1R10",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "fea455330f3401005a992331aaeb48ca6b7a8c225c5213723e50b64d63f96009",
+      "simulation.log": "be416811eed698031072dc4bcdfc3b62119c7eeb7da8d62fcda22382849a10bf",
+      "simulation.resource_usage.json": "b4e8fd19a1677c95c8012f69c3e93ba965ddac92f51bf63327753005b99ba558",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M1W2",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "07b837aacac4ba160b75bad3a97ad5cafdd52431615c063d06f6eda10ed7f0a1",
+      "simulation.log": "d794cdb24a2467eb7cd0c7ca2933a539bfe4e6a3bc8c1502e263a7f0178474c5",
+      "simulation.resource_usage.json": "65ba2fee06c72ddc3ce2776a4c7097af04f66e683436993de095882a1182da97",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M1W32",
+    "method": 1,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "9323d8931b86ea90413fb6e1e1000e67f374715543501a1906cacb2de95031bd",
+      "simulation.log": "8d0aec7dbf264ab390230077118d8552730040fe974e5111b3af7909d5252b57",
+      "simulation.resource_usage.json": "4291642b30f4658fe48d1cf669c9bd3ffb74e60a83d6013d14a6eb301cdd0493",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M2",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "e69ea81e9280a9d5d9d37631ac3813f68747b5b109158dd503987b0dcb536c07",
+      "simulation.log": "f4542a2cab9628c0d8a6da0bf503e8ed889f7b28d90baabe2e2e1c23b0da9b80",
+      "simulation.resource_usage.json": "1cfa56c016e88dcdf9ab607e759bb3c92b0e1feba9c93c9ee8574192d6b280e0",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M2R01",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "0441010bb62f990b9e4a87b2f03f9d03525d660bdeef8d267931120160c4f074",
+      "simulation.log": "e9acf6ca0fe7905bafbdbfab6a1440c909e1efbd7eb47b313e29544693dc9c02",
+      "simulation.resource_usage.json": "07792a683e4db886489f0a234aa9410b8b77098afc0caaff19000e9ee186d20e",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M2R10",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "af18571db8501b26ae460939082408a31897f6ec61a67dfa1507aa9502bcbc39",
+      "simulation.log": "29da3705c7baabfe9d5c11078af0bd1b3199716a9b48bd056cd6fca3b7f6e9c0",
+      "simulation.resource_usage.json": "cca8a258069f29523ea6ed8b75da0b97c9029780c3c67ed6fb29857326344640",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M2W2",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "5d7560e97be64f07777d442e6a59f9886b6d2301841e65b9c33e7d168babc5c1",
+      "simulation.log": "b901d6172eaebdd1ed5a1694e8c0eeb17cc16da00a233e9201a523432cea2974",
+      "simulation.resource_usage.json": "d8d0bbe9287ec68d23d509521fc8eb557617aaec569d99a0583880814a5d36c4",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M2W32",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "427c47992a32b1aa3d0b91c558741295ccf1656642a5b8d78bad115c6f95b51c",
+      "simulation.log": "903faeb90fe9a5f1f7bdd97fe1725db9b7501570ea4e94221b51151648c572ff",
+      "simulation.resource_usage.json": "b96bd63c78220e6d171454d8356885a1db14bac0e17de3302a54716636759d6f",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M3",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "ded36bc049c6f866a1b6df316824020f58802a6b97403c2e1c5ff88997eab89e",
+      "simulation.log": "3a166f8291a57a040dc18dfaf3acc9b31f0e7a90d93d7b58d26f2dedd9c60e45",
+      "simulation.resource_usage.json": "abfa225a5ef5ceeb64b40d16089d0f9d394401841c2a6357941b56603e29ec0d",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M3R01",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "c7bb01b47e5374471ddb09ab3eb3da9b591c9036eebb55780cdeb176f67e4ac0",
+      "simulation.log": "8c9f24912ee0277236ae436528f54b30a04d1bd355b6aa0f3e20a01e23cdf38c",
+      "simulation.resource_usage.json": "893236b9f8e2ad2b32a3606fc1d47cfa554ad83da176262b3a6de0a9f8d74573",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M3R10",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "0b95cc30c2e6394fd1865edd219e68a01dcc459350f9ee989c8d92f579dea2db",
+      "simulation.log": "a69135eee4cb55c513879eaf82ccfdb704914300815be73a7f6a9ccaadda6d7c",
+      "simulation.resource_usage.json": "b6ffd3556b2833dc385bc719162a58df38770a1f0f79e0ca40ce000afef4fd23",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M3W2",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "a52c24b3469479fb2f58548c1a0b8f82f199bb236c800a99538e9f17a36b43ba",
+      "simulation.log": "6be75535097c16dba3a81b51414f78b2e591182b68c266418b4d991996c89b30",
+      "simulation.resource_usage.json": "4a68227be9b79bb3ef88424abf493be1454f2e63b8241c05d77884e16d5fe9d8",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M3W32",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "ae5996dc407e36b1a9b365c5de38f18dd469cf5b602b7df8c60289a9e400009d",
+      "simulation.log": "95bcf736839129b2da4ec819f720580e7de2346209790323da2cc04b692b9d74",
+      "simulation.resource_usage.json": "2df6a0fa16da2732b221a5534e1cbd2d3f353e1bdb3b7fec24b854c11ae3f912",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M4",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "8d7be7f0c87cc4f142850c16efca8b6380d52c445c89bea2569c3a319067a90d",
+      "simulation.log": "bf9ca2d83a331378af0a23b64b9c99989bb64e0d1cd322191809124d3452b2c9",
+      "simulation.resource_usage.json": "f9d16a7e49c32bba2b22a17a729bdc756f19470fd7292680a323184a193dae16",
+      "vectors.txt": "e92115c62ed60b2b09b49a5fbce9e7addd634ed5f2e5f6843f20abc433ad3c15"
+    }
+  },
+  {
+    "config": "M4R01",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "27f135c7e1a5f812e5a0c5b5fda0c7a2f45df407e410e0605ab9120f355fc4e9",
+      "simulation.log": "c3e0477bfffa69812f120cd64ef7dae39ecacb70d8c4a674dc7b296510cf6515",
+      "simulation.resource_usage.json": "08fdee0b5e6125996ed0d6e6c9b3a25047f066f28dfdb2823774168c4b969b58",
+      "vectors.txt": "c8e9382c68cede643f2c7c1882722a9fe31f2f6d72546c837400f358999d9868"
+    }
+  },
+  {
+    "config": "M4R10",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "b61ca5a362593682c89512c0c5a072b9ae43274deff796ff8fc66abf521fde1a",
+      "simulation.log": "c8d3fd73fd0c9c171bad3fed3c23ea851b29bf3d57767bd193bc7f4e49e57de5",
+      "simulation.resource_usage.json": "749b6c6d58f16ebab96f546d301ccf4625bdbf1afbb24bdbdc0f8be5ada53b59",
+      "vectors.txt": "21d36ffbc84e8b2b7727e3d6df1b717070655c6f3509ce0be1a1ea0eb4ca4d6e"
+    }
+  },
+  {
+    "config": "M4W2",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "44cb343041df878b212fa3fef35bdeca723a25be8742ffa45b16366d53320620",
+      "simulation.log": "d31fe8a088a1171bd869cd0f49e85219e6407e7c3f06b2525543400266014b59",
+      "simulation.resource_usage.json": "35c919d91200b67fde5e08600eece41b477d4c19b999682edfd7ea2b46ba0f4c",
+      "vectors.txt": "6d0351324459cd2ae315a8d665f4200d3e2aac9244f1fc0936a0e4a0b0ba280d"
+    }
+  },
+  {
+    "config": "M4W32",
+    "method": 4,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "6acc1fd46fda0e371b1b3b17389afda7671772e53cec435b88ae08fd33037414",
+      "simulation.log": "63086708bf6e3a431a2252cdcb557b9317beff654bea594c46e6a36e60ccc182",
+      "simulation.resource_usage.json": "76897076d3057fa7fb9055c779cab6545d627243cc71f8b55fb7e462baa5d4c3",
+      "vectors.txt": "822a1843d743c0ab15486596ab5cddcf8a69e1f0dd9b7c8a53d6aad484ece2a6"
+    }
+  },
+  {
+    "config": "M3W6D24",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T204355.142118Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "1e457ca9a6c3987f552827f5de8164335746a77745d7abf12a8ba84b2f56f1a0",
+      "simulation.log": "31ce132d84d375a8506da4a71a9125dfe8651461a1a6354f92e11dab2dc6f5ba",
+      "simulation.resource_usage.json": "c1e39c7c34e917deeb27e047d6119637dbc56bddf00b658975e732d5c7a2e2c5",
+      "vectors.txt": "209841e4dc65ddd84ae8c226b5531149ddccd3dd5844c08fbc111517639a2433"
+    }
+  },
+  {
+    "config": "M3W3D24",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "424009ed632ad27bf63b09de9f312a4f4c4cdc54074aaa8f3dd7d00ae9f390ae",
+      "simulation.log": "9abe13b71d10c2c49b0b2630bddaaa9ed29c5f67bf31d63c16f58c3416d844a6",
+      "simulation.resource_usage.json": "c289afc77669a4132d5e3cce2b5e529b6fd71c662a6234aa141f4f38cfddceaa",
+      "vectors.txt": "6526073c452a4e462080f30159976cb7b3a15da8287f1dd340da04a6e5fd6044"
+    }
+  },
+  {
+    "config": "M3W3D24",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "ff513a99cece2a70a89b541d18c5a768f0685bcec77eadec741f30d7ae11af0e",
+      "simulation.log": "b70ebf5b6c0853ce0f59236dcfee4f8aa2fdd2e5c7a374d7e6157bde0856aba9",
+      "simulation.resource_usage.json": "dc5f452472fc4f635f6ae26509cd4504a87592b41002627d62ab1c2999bba835",
+      "vectors.txt": "66c2114c7ba79531da0104a33007d2d4b1e4026e046942d2d9388e691fc1d7a8"
+    }
+  },
+  {
+    "config": "M3W3D24",
+    "method": 3,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "fc048f840b9d5ab62cf57a9b4cc41ff16b387d0aa53b27fd099a9d1a7e27d2eb",
+      "simulation.log": "a189911764ad78fc8fc946cb856170fecbeb915e8772add55ed590081cf7cc84",
+      "simulation.resource_usage.json": "bbd4f13428d6e0bfcc4f1f56b8635adb35d4d75666320c064b5a272bed8c5f7f",
+      "vectors.txt": "263f4b13954298d789e007ba61f2b715fd10baae4c6bb1adb5f42e0d90cc10a8"
+    }
+  },
+  {
+    "config": "M2W16D8",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "3f46459db646f5c8d8e9f9eac9d74c954589709cd1e933b8fb29503088fb99e1",
+      "simulation.log": "b665b35b10b0dab680e5e36b7e0182b616fe5ddd9895b180cff3f8b21086f3a2",
+      "simulation.resource_usage.json": "58360e9f567ee6a5412bd28b5e15dabea50a7330ae0d378eff015716b27aeb7c",
+      "vectors.txt": "c9ef86378eb778d1f0f20f5ad997e02f9b9ee5d47d22a6ccd11ff45d097e64e2"
+    }
+  },
+  {
+    "config": "M2W16D8",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261026,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "265cf42b305cbba7c9cb1f28a992697b6e73705d76c8a5130d0ab803c522c355",
+      "simulation.log": "39794b7145ac8fde33ebc035a7188a218e461534f2ef8df145f3296df1839e50",
+      "simulation.resource_usage.json": "2cb6ae32a351e36dedaa1d6f8bcae21a0985bd7be0983973e63757278f29bc96",
+      "vectors.txt": "263f1ca8ef381a4908b4542c8271b7a1b27bd64588ec3f73f07178ceec8a9efd"
+    }
+  },
+  {
+    "config": "M2W16D8",
+    "method": 2,
+    "case": "t_crc_options",
+    "seed": 20261027,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "regression",
+    "hashes": {
+      "coverage.dat": "98efb066ab535075f17307ffaddde9a8b13f18181a1df9e4963776dc8619132c",
+      "simulation.log": "d1936b8c2d9672546e03e4b734e43f0129cc985e920d1b723af06ce01b4d51d1",
+      "simulation.resource_usage.json": "75a017c22287ed779b70be1ffa642359d8238dd09a49fd76557efac05765fa43",
+      "vectors.txt": "a739939b09a4742b17a66b5dd237263ed82f535d4e174633debf3b8ae3570ca4"
+    }
+  },
+  {
+    "config": "M3W3D24",
+    "method": 3,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "394aefe8787cf8d3d955ff5c4d3335154429dc0940fe85451ff9abba95d4441b",
+      "simulation.log": "6f2a9990c21e774ef917fe33d4e01f1d5d52382dadff7347e4f31469c1307fd9",
+      "simulation.resource_usage.json": "1c65bc2c896981a4d1acff087b644742d78b4a2620c56f217ede74b0171fd3fe",
+      "vectors.txt": "6526073c452a4e462080f30159976cb7b3a15da8287f1dd340da04a6e5fd6044"
+    }
+  },
+  {
+    "config": "M2W16D8",
+    "method": 2,
+    "case": "t_crc_reset",
+    "seed": 20261025,
+    "fault": "-",
+    "result": "pass",
+    "first_failure": "",
+    "campaign": "20261216T205148.124453Z",
+    "phase": "supplemental_reset",
+    "hashes": {
+      "coverage.dat": "6a6e9d37db75ccb2aca7d4bf97d2ac5371ef34dd2fee22dce9dea0e80c29228e",
+      "simulation.log": "0c88e1b0a51b4181ebc20bdc765892f2deb4db8ee262050d14d64c68206f4d92",
+      "simulation.resource_usage.json": "68d931a444535c5b52ca0ea7ac4e3ca9ac81c5dfa03d75cf956b496233f8f2d9",
+      "vectors.txt": "c9ef86378eb778d1f0f20f5ad997e02f9b9ee5d47d22a6ccd11ff45d097e64e2"
+    }
+  }
+]

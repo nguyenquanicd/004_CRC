@@ -1,0 +1,27 @@
+%Warning-UNUSEDSIGNAL: rtl\m_crc_apb4.sv:38:23: Signal is not used: 'i_pprot'
+                                              : ... note: In instance 'm_crc_apb4'
+   38 |   input  wire  [2:0]  i_pprot,
+      |                       ^~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.053
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: rtl\m_crc_apb4.sv:66:17: Bits of signal are not used: 'w_bus_result'[103:32]
+                                              : ... note: In instance 'm_crc_apb4'
+   66 |   logic [103:0] w_bus_result;
+      |                 ^~~~~~~~~~~~
+%Warning-SYNCASYNCNET: rtl\../../000_Common/rtl_cells\VLSIT_CELL_SYNC_2FF_RN.sv:31:32: Signal flopped as both synchronous and async: 'm_crc_apb4.u_bus_rst.gen_sync2.u_dont_touch_sync2ff.reg_chain'
+                       rtl\../../000_Common/rtl_cells\VLSIT_CELL_SYNC_2FF_RN.sv:31:32: ... Location of async usage
+   31 |   logic [LPARA_CELL_STAGE-1:0] reg_chain;
+      |                                ^~~~~~~~~
+                       rtl\../../000_Common/rtl_cells\VLSIT_CELL_SYNC_2FF_RN.sv:39:21: ... Location of sync usage
+   39 |       reg_chain <= {reg_chain[LPARA_CELL_STAGE-2:0], D};
+      |                     ^~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/SYNCASYNCNET?v=5.053
+                       ... Use "/* verilator lint_off SYNCASYNCNET */" and lint_on around source to disable this message.
+%Warning-SYNCASYNCNET: rtl\../../000_Common/rtl_cells\VLSIT_CELL_SYNC_2FF_RN.sv:31:32: Signal flopped as both synchronous and async: 'm_crc_apb4.u_core_rst.gen_sync2.u_dont_touch_sync2ff.reg_chain'
+                       rtl\../../000_Common/rtl_cells\VLSIT_CELL_SYNC_2FF_RN.sv:31:32: ... Location of async usage
+   31 |   logic [LPARA_CELL_STAGE-1:0] reg_chain;
+      |                                ^~~~~~~~~
+                       rtl\../../000_Common/rtl_cells\VLSIT_CELL_SYNC_2FF_RN.sv:31:32: ... Location of sync usage
+   31 |   logic [LPARA_CELL_STAGE-1:0] reg_chain;
+      |                                ^~~~~~~~~
+%Error: Exiting due to 4 warning(s)

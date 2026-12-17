@@ -178,6 +178,13 @@ module m_crc_gen #(
         .PARA_CRC_REF_IN  (PARA_CRC_REF_IN),
         .PARA_CRC_REF_OUT (PARA_CRC_REF_OUT)
       ) u_crc_parallel_full (
+        .i_job_start   (1'b0),
+        .i_cfg_width   (6'd0),
+        .i_cfg_poly    ('0),
+        .i_cfg_init    ('0),
+        .i_cfg_xor     ('0),
+        .i_cfg_ref_in  (1'b0),
+        .i_cfg_ref_out (1'b0),
         .i_clk_crc    (i_clk_crc),
         .i_rst_n_crc  (i_rst_n_crc),
         .i_data       (i_data),

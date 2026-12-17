@@ -1,0 +1,270 @@
+{
+  "module": "m_vlsit_csr_crc",
+  "prefix": "crc",
+  "async": 0,
+  "ip_version": {
+    "major": 1,
+    "minor": 1
+  },
+  "registers": [
+    {
+      "name": "crc_version",
+      "offset": "0x0",
+      "description": "IP version. Reports the major and minor version of the register contract.",
+      "fields": [
+        {
+          "name": "ver_major",
+          "bits": "[31:16]",
+          "type": "ro",
+          "reset": "0x1",
+          "description": "Major version number of the APB register interface.\n\nUsage: Read to select the compatible driver interface.\n\nValues:\n0x1 major version one.\n\nUnit: none.\n\nLimits: Read-only parameter constant."
+        },
+        {
+          "name": "ver_minor",
+          "bits": "[15:0]",
+          "type": "ro",
+          "reset": "0x1",
+          "description": "Minor version number of the APB register interface.\n\nUsage: Read during discovery or when logging the exact interface revision.\n\nValues:\n0x1 minor version one.\n\nUnit: none.\n\nLimits: Read-only parameter constant."
+        }
+      ]
+    },
+    {
+      "name": "crc_ctrl",
+      "offset": "0x4",
+      "description": "Job control. Selects the input source and starts a configured CRC job.",
+      "fields": [
+        {
+          "name": "start",
+          "bits": "[0]",
+          "type": "wo",
+          "reset": "0x0",
+          "description": "Start event for the configured CRC job and length.\n\nUsage: Write one after programming the job and polling JOB_READY.\n\nValues:\n0x0 deasserted;\n0x1 submit the new job.\n\nUnit: none.\n\nLimits: Reads zero. The write must complete successfully. Invalid configuration is rejected."
+        },
+        {
+          "name": "dma_en",
+          "bits": "[1]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Direct Memory Access enables one input credit for each data beat.\n\nUsage: Set together with START to select DMA for the current job.\n\nValues:\n0x0 deasserted;\n0x1 use DMA requests to supply data.\n\nUnit: none.\n\nLimits: Writable while the peripheral is idle."
+        }
+      ]
+    },
+    {
+      "name": "crc_cfg",
+      "offset": "0x8",
+      "description": "CRC configuration. Programs the CRC width and input and output reflection.",
+      "fields": [
+        {
+          "name": "width",
+          "bits": "[5:0]",
+          "type": "rw",
+          "reset": "0x8",
+          "description": "Number of significant CRC state and result bits.\n\nUsage: Set while the peripheral is idle before starting a job.\n\nValues:\n0x2 to 0x20 supported CRC widths.\n\nUnit: bit.\n\nLimits: Other values are rejected at START."
+        },
+        {
+          "name": "ref_in",
+          "bits": "[8]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Input reflection reverses the bit order inside each valid byte.\n\nUsage: Set before starting a job or leave zero for most significant bit first.\n\nValues:\n0x0 deasserted;\n0x1 reflect input bytes.\n\nUnit: none.\n\nLimits: Does not reverse the order of byte lanes."
+        },
+        {
+          "name": "ref_out",
+          "bits": "[9]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Output reflection reverses the selected width before final XOR.\n\nUsage: Set before START for a reflected output representation.\n\nValues:\n0x0 deasserted;\n0x1 reflect the final CRC.\n\nUnit: none.\n\nLimits: Only the configured CRC field is reflected."
+        }
+      ]
+    },
+    {
+      "name": "crc_poly",
+      "offset": "0xc",
+      "description": "Polynomial. Holds the lower coefficients of the selected monic divisor.",
+      "fields": [
+        {
+          "name": "coefficients",
+          "bits": "[31:0]",
+          "type": "rw",
+          "reset": "0x7",
+          "description": "Polynomial coefficients of the CRC excluding the implicit highest term.\n\nUsage: Program before starting a job.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: none.\n\nLimits: Must be odd and fit within the configured width."
+        }
+      ]
+    },
+    {
+      "name": "crc_init",
+      "offset": "0x10",
+      "description": "Initial state. Supplies the seed loaded once at the start of each job.",
+      "fields": [
+        {
+          "name": "seed",
+          "bits": "[31:0]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Initial CRC state before processing the first payload bit.\n\nUsage: Program before starting a job.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: none.\n\nLimits: High bits beyond the configured width must be zero."
+        }
+      ]
+    },
+    {
+      "name": "crc_xor_out",
+      "offset": "0x14",
+      "description": "Output XOR. Applies an exclusive OR mask after CRC finalization.",
+      "fields": [
+        {
+          "name": "mask",
+          "bits": "[31:0]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Output mask applied after the optional result reflection.\n\nUsage: Program before starting a job.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: none.\n\nLimits: High bits beyond the configured width must be zero."
+        }
+      ]
+    },
+    {
+      "name": "crc_length_lo",
+      "offset": "0x18",
+      "description": "Byte length low. Sets the lower half of the total byte count.",
+      "fields": [
+        {
+          "name": "bytes_low",
+          "bits": "[31:0]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Lower 32 bits of the original byte length of the CRC job.\n\nUsage: Program both length registers before write to START.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: byte.\n\nLimits: The combined length must be nonzero."
+        }
+      ]
+    },
+    {
+      "name": "crc_length_hi",
+      "offset": "0x1c",
+      "description": "Byte length high. Sets the upper half of the total byte count.",
+      "fields": [
+        {
+          "name": "bytes_high",
+          "bits": "[31:0]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Upper 32 bits of the original byte length of the CRC job.\n\nUsage: Program zero for jobs shorter than four gibibytes.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: byte scale.\n\nLimits: One unit of this register represents 4294967296 bytes."
+        }
+      ]
+    },
+    {
+      "name": "crc_data",
+      "offset": "0x20",
+      "description": "Payload window. Queues an input beat at the fixed peripheral address.",
+      "fields": [
+        {
+          "name": "payload",
+          "bits": "[31:0]",
+          "type": "wo",
+          "reset": "0x0",
+          "description": "Payload bytes copied into the ingress FIFO on successful writes.\n\nUsage: Write lower lane first, using full beats except for the final tail.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: byte lanes.\n\nLimits: Does not store a readable CSR. Exact final low-lane strobe or a padded full word is accepted."
+        }
+      ]
+    },
+    {
+      "name": "crc_result",
+      "offset": "0x24",
+      "description": "CRC result. Reports the latest completed job in a right-aligned field.",
+      "fields": [
+        {
+          "name": "crc",
+          "bits": "[31:0]",
+          "type": "ro",
+          "reset": "0x0",
+          "description": "Most recent finalized CRC value with unused high bits zero.\n\nUsage: Read after STATUS.RESULT_VALID is set.\n\nValues:\n0x00000000 to 0xFFFFFFFF 32-bit field values.\n\nUnit: none.\n\nLimits: Previous data may remain when RESULT_VALID is zero."
+        }
+      ]
+    },
+    {
+      "name": "crc_status",
+      "offset": "0x28",
+      "description": "Peripheral status. Reports progress, availability and FIFO backpressure.",
+      "fields": [
+        {
+          "name": "busy",
+          "bits": "[0]",
+          "type": "ro",
+          "reset": "0x0",
+          "description": "Busy flag indicating that a software job is still in progress.\n\nUsage: Poll to check whether the started job is still active.\n\nValues:\n0x0 deasserted;\n0x1 an active job has not retired.\n\nUnit: none.\n\nLimits: Completion includes the final DMA credit when enabled."
+        },
+        {
+          "name": "fifo_full",
+          "bits": "[1]",
+          "type": "ro",
+          "reset": "0x0",
+          "description": "FIFO full flag reflects the write-side backpressure state.\n\nUsage: Read to inspect occupancy-related blocking of payload writes.\n\nValues:\n0x0 deasserted;\n0x1 the next legal write cannot enter the FIFO.\n\nUnit: none.\n\nLimits: The synchronized pointer can defer release after a pop."
+        },
+        {
+          "name": "result_valid",
+          "bits": "[2]",
+          "type": "ro",
+          "reset": "0x0",
+          "description": "Result validity flag for CRC data after the job completes.\n\nUsage: Read and confirm before consuming the RESULT register.\n\nValues:\n0x0 deasserted;\n0x1 RESULT holds the current completed value.\n\nUnit: none.\n\nLimits: Cleared by an accepted new START."
+        },
+        {
+          "name": "job_ready",
+          "bits": "[3]",
+          "type": "ro",
+          "reset": "0x0",
+          "description": "Ready flag confirms CORE reset release and job channel availability.\n\nUsage: Poll before writing a new START.\n\nValues:\n0x0 deasserted;\n0x1 a valid START can be submitted.\n\nUnit: none.\n\nLimits: Job configuration is validated separately."
+        }
+      ]
+    },
+    {
+      "name": "crc_irq_enable",
+      "offset": "0x2c",
+      "description": "Interrupt enables. Selects which latched flags drive the interrupt output.",
+      "fields": [
+        {
+          "name": "done_en",
+          "bits": "[0]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Enables the completion interrupt from the BUS-domain DONE flag.\n\nUsage: Set to let DONE drive the interrupt output.\n\nValues:\n0x0 deasserted;\n0x1 enable DONE interrupt.\n\nUnit: none.\n\nLimits: Does not change the underlying sticky flag."
+        },
+        {
+          "name": "error_en",
+          "bits": "[1]",
+          "type": "rw",
+          "reset": "0x0",
+          "description": "Enables the error interrupt from the BUS-domain ERROR flag.\n\nUsage: Set to let ERROR drive the interrupt output.\n\nValues:\n0x0 deasserted;\n0x1 enable ERROR interrupt.\n\nUnit: none.\n\nLimits: Does not change the underlying sticky flag."
+        }
+      ]
+    },
+    {
+      "name": "crc_irq_status",
+      "offset": "0x30",
+      "description": "Interrupt status. Holds completion and error flags until software clears them.",
+      "fields": [
+        {
+          "name": "done",
+          "bits": "[0]",
+          "type": "w1c",
+          "reset": "0x0",
+          "description": "Sticky completion flag set when a job result becomes visible.\n\nUsage: Read the cause and write one to clear the recorded completion.\n\nValues:\n0x0 deasserted;\n0x1 completion has been recorded.\n\nUnit: none.\n\nLimits: Event set takes priority over concurrent clear."
+        },
+        {
+          "name": "error",
+          "bits": "[1]",
+          "type": "w1c",
+          "reset": "0x0",
+          "description": "Sticky error flag set for a failed APB transaction.\n\nUsage: Read the cause and write one to clear the recorded error.\n\nValues:\n0x0 deasserted;\n0x1 an APB transfer completed with PSLVERR.\n\nUnit: none.\n\nLimits: Event set takes priority over concurrent clear."
+        }
+      ]
+    },
+    {
+      "name": "crc_fifo_capacity",
+      "offset": "0x34",
+      "description": "FIFO capacity. Reports the implemented number of ingress entries.",
+      "fields": [
+        {
+          "name": "entries",
+          "bits": "[15:0]",
+          "type": "ro",
+          "reset": "0x10",
+          "description": "Implemented number of data entries in the asynchronous FIFO.\n\nUsage: Read to discover the FIFO depth of the integration.\n\nValues:\n0x2 to 0x400 elaborated legal capacity.\n\nUnit: entry.\n\nLimits: Reset column documents the default parameter. The live value is an elaboration constant."
+        }
+      ]
+    }
+  ]
+}

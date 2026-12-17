@@ -1,0 +1,4436 @@
+[
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_0",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_0",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_1",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_0",
+    "hit": true
+  },
+  {
+    "config": "M0",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_1",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M0R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M0R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "post_reset_init",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "reset_active",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "reset_check_pending",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "reset_gen_pending",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "reset_idle",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M0R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M0W2",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M0W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_0",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_0",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_1",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_0",
+    "hit": true
+  },
+  {
+    "config": "M1",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_1",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M1R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M1R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "post_reset_init",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "reset_active",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "reset_check_pending",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "reset_gen_pending",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "reset_idle",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M1R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M1W2",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_10",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_11",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_12",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_13",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_14",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_15",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_16",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_17",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_18",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_19",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_20",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_21",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_22",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_23",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_24",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_25",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_26",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_27",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_28",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_29",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_30",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_31",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_32",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_5",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_6",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_7",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_8",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_9",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_10",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_11",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_12",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_13",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_14",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_15",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_16",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_17",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_18",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_19",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_20",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_21",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_22",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_23",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_24",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_25",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_26",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_27",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_28",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_29",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_30",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_31",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_32",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_5",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_6",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_7",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_8",
+    "hit": true
+  },
+  {
+    "config": "M1W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_9",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_0",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_0",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_1",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_0",
+    "hit": true
+  },
+  {
+    "config": "M2",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_1",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M2R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M2R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "post_reset_init",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "reset_active",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "reset_check_pending",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "reset_gen_pending",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "reset_idle",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M2R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2W2",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_10",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_11",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_12",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_13",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_14",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_15",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_16",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_17",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_18",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_19",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_20",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_21",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_22",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_23",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_24",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_25",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_26",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_27",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_28",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_29",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_30",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_31",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_32",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_5",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_6",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_7",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_8",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_9",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_10",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_11",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_12",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_13",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_14",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_15",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_16",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_17",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_18",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_19",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_20",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_21",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_22",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_23",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_24",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_25",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_26",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_27",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_28",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_29",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_30",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_31",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_32",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_5",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_6",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_7",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_8",
+    "hit": true
+  },
+  {
+    "config": "M2W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_9",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_0",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_0",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_1",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_0",
+    "hit": true
+  },
+  {
+    "config": "M3",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_1",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M3R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M3R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "post_reset_init",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "reset_active",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "reset_check_pending",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "reset_gen_pending",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "reset_idle",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M3R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3W2",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_10",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_11",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_12",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_13",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_14",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_15",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_16",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_17",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_18",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_19",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_20",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_21",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_22",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_23",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_24",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_25",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_26",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_27",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_28",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_29",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_30",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_31",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_32",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_5",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_6",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_7",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_8",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_9",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_10",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_11",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_12",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_13",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_14",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_15",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_16",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_17",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_18",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_19",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_20",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_21",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_22",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_23",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_24",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_25",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_26",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_27",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_28",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_29",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_30",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_31",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_32",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_5",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_6",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_7",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_8",
+    "hit": true
+  },
+  {
+    "config": "M3W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_9",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_0",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "peer_progress_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_0",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "result_retire_1",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_0",
+    "hit": true
+  },
+  {
+    "config": "M4",
+    "case": "t_crc_duplex",
+    "bin": "stalled_final_1",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M4R01",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M4R10",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "post_reset_init",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "reset_active",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "reset_check_pending",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "reset_gen_pending",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "reset_idle",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_0",
+    "hit": true
+  },
+  {
+    "config": "M4R11",
+    "case": "t_crc_reset",
+    "bin": "result_hold_1",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M4W2",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_10",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_11",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_12",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_13",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_14",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_15",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_16",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_17",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_18",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_19",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_20",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_21",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_22",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_23",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_24",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_25",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_26",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_27",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_28",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_29",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_30",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_31",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_32",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_4",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_5",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_6",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_7",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_8",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_0_9",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_10",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_11",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_12",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_13",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_14",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_15",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_16",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_17",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_18",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_19",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_20",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_21",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_22",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_23",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_24",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_25",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_26",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_27",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_28",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_29",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_30",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_31",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_32",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_4",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_5",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_6",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_7",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_8",
+    "hit": true
+  },
+  {
+    "config": "M4W32",
+    "case": "t_crc_options",
+    "bin": "prefix_1_9",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3W6D24",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "prefix_0_2",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "prefix_0_3",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "prefix_1_2",
+    "hit": true
+  },
+  {
+    "config": "M3W3D24",
+    "case": "t_crc_options",
+    "bin": "prefix_1_3",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "crc",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "match",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "mismatch",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "multi_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "multi_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "one_beat_0",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "one_beat_1",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "prefix_0_1",
+    "hit": true
+  },
+  {
+    "config": "M2W16D8",
+    "case": "t_crc_options",
+    "bin": "prefix_1_1",
+    "hit": true
+  }
+]

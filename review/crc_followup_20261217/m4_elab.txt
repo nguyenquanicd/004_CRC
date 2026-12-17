@@ -1,0 +1,6 @@
+binary enables of m_crc_parallel_full: PARA_SW_CFG=0
+CONFIG default: 0 findings
+CONFIG all_off: 0 findings
+CONFIG all_on: 0 findings
+CONFIG flip:PARA_SW_CFG: 0 findings
+RESULT: 0 findings in 4 configurations, 0 errors
