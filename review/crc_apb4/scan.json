@@ -1,6 +1,6 @@
 {
   "root": [
-    "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\004_CRC\\rtl"
+    "rtl"
   ],
   "top": "m_crc_engine",
   "top_candidates": [

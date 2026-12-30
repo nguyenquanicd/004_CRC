@@ -105,7 +105,7 @@ Record exact title, revision, document ID, controlled location/URL, and applicab
 4. REF-004 defines the language baseline subject to REF-003 and the selected synthesis frontend.
 5. The IP has no CSR interface; elaboration parameters are the only configuration mechanism.
 
-**Naming rule:** default naming rule from the `vlsit-rtl-generator` skill, VLSIT RTL Design Rules v2, section 2; path `C:\HQuan\102_MyGithub\VLSIT_RTL_Generator_AI_Model\spec_template\VLSIT_RTL_Design_Rule.md`; version v2 (rule R-026; same default selected previously by the user).
+**Naming rule:** default naming rule from the `vlsit-rtl-generator` skill, VLSIT RTL Design Rules v2, section 2; path `../spec_template/VLSIT_RTL_Design_Rule.md`; version v2 (rule R-026; same default selected previously by the user).
 
 ### 2.3 Compliance declaration
 

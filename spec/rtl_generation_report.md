@@ -72,11 +72,11 @@ clock-domain crossing. No deviations from a SHOULD rule were needed (R-011).
 ## Reproduction commands
 
 ```powershell
-python "C:\Users\PC\.codex\skills\vlsit-rtl-generator\scripts\vlsit_rtl_check.py" check `
-  "C:\HQuan\102_MyGithub\VLSIT_RTL_Generator_AI_Model\common_rtl\004_CRC\rtl"
+python "tools/.codex/skills/vlsit-rtl-generator/scripts/vlsit_rtl_check.py" check `
+  "rtl"
 
-python "C:\Users\PC\.codex\skills\vlsit-rtl-generator\scripts\vlsit_lint_rtl.py" lint `
-  "C:\HQuan\102_MyGithub\VLSIT_RTL_Generator_AI_Model\common_rtl\filelist.f" `
+python "tools/.codex/skills/vlsit-rtl-generator/scripts/vlsit_lint_rtl.py" lint `
+  "../filelist.f" `
   --top m_crc_engine --tool verilator
 
 verilator_bin --lint-only -Wall --top-module m_crc_engine `

@@ -237,8 +237,8 @@
   "rtl_manifest_sha256": "310a5a71c5ae6ddb9ca013394befd7ca7df8f404fd093c7d81b22199e5e3a4ab",
   "excluded_points": 1666,
   "campaigns": [
-    "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\004_CRC\\verification\\sim\\verilator_crc\\runs\\20261216T204355.142118Z",
-    "C:\\HQuan\\102_MyGithub\\VLSIT_OPEN_IP_CORE\\004_CRC\\verification\\sim\\verilator_crc\\runs\\20261216T205148.124453Z"
+    "verification/sim/verilator_crc/runs/20261216T204355.142118Z",
+    "verification/sim/verilator_crc/runs/20261216T205148.124453Z"
   ],
   "approval": {
     "gate": "G5",
